@@ -51,3 +51,12 @@
 
   * Isikan Form Fullname dan Username sesuai keinginan kemudian pilih "Next"
     * ![gambar 15](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/blob/main/Image/Install%20Fedora%2038/gambar%2015.png)
+
+  * Isikan Form Password dan Confirm Password sesuai keinginan kemudian pilih "Next"
+    * ![gambar 16](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/blob/main/Image/Install%20Fedora%2038/gambar%2016.png)
+
+  * Pilih "Start Using Fedora Linux"
+    * ![gambar 17](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/blob/main/Image/Install%20Fedora%2038/gambar%2017.png)
+
+  * Jika keluar jendela Gnome Tour pilih "No Thanks" dan proses instalasi Fedora 38 selesai
+    * ![gambar 18](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/blob/main/Image/Install%20Fedora%2038/gambar%2018.png)
