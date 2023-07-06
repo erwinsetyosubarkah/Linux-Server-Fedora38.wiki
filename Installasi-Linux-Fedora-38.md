@@ -31,3 +31,5 @@
 
   * Pilih "Begin Installation" lalu tunggu proses installasi selesai
      * ![gambar 8](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/blob/main/Image/Install%20Fedora%2038/gambar%208.png)
+
+     * ![gambar 9](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/blob/main/Image/Install%20Fedora%2038/gambar%209.png)
