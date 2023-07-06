@@ -38,3 +38,10 @@
      * ![gambar 10](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/blob/main/Image/Install%20Fedora%2038/gambar%2010.png)
 
   * Lalu restart Komputer dan cabut usb bootable atau DVD bootable kemudian booting via Hardisk/SSD
+    * ![gambar 11](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/blob/main/Image/Install%20Fedora%2038/gambar%2011.png)
+
+  * Kemudian Tampil seperti gambar dibawah ini. Kemudian pilih "Start Setup"
+    * ![gambar 12](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/blob/main/Image/Install%20Fedora%2038/gambar%2012.png)
+
+  * Pada halaman Privacy pilih "Next"
+    * ![gambar 13](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/blob/main/Image/Install%20Fedora%2038/gambar%2013.png)
