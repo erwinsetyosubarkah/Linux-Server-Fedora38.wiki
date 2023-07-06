@@ -29,5 +29,5 @@
   * Atur timezone sesuai lokasi lalu pilih "Done"
      * ![gambar 7](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/blob/main/Image/Install%20Fedora%2038/gambar%207.png)
 
-  * Pilih "Begin Installation"
+  * Pilih "Begin Installation" lalu tunggu proses installasi selesai
      * ![gambar 8](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/blob/main/Image/Install%20Fedora%2038/gambar%208.png)
