@@ -66,3 +66,18 @@
 
 * Kemudian untuk menambahkan minimise dan maximise install gnome-tweaks
   * `sudo dnf install gnome-tweaks`
+
+* Lalu jalankan gnome-tweaks
+  * `gnome-tweaks`
+
+* Pilih "Continue"
+  * ![gambar 19](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/blob/main/Image/Install%20Fedora%2038/gambar%2019.png)
+
+* Pilih "Window Titlebars"
+  * ![gambar 20](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/blob/main/Image/Install%20Fedora%2038/gambar%2020.png)
+
+* Atifkan togle Maximise dan Minimise lalu pilih "close"
+  * ![gambar 21](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/blob/main/Image/Install%20Fedora%2038/gambar%2021.png)
+
+***
+Selesai sudah Tutorial Installasi Linux Fedora 38
