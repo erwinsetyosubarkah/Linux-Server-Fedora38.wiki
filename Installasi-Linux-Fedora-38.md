@@ -1,5 +1,5 @@
 # Installasi Linux Fedora 38
-
+***
 * Download Iso Installer Linux Fedora 38 -> [Download](https://fedoraproject.org/workstation/download/)
 
 * Buat file iso tersebut menjadi usb bootable installer atau DVD bottable installer
@@ -60,3 +60,9 @@
 
   * Jika keluar jendela Gnome Tour pilih "No Thanks" dan proses instalasi Fedora 38 selesai
     * ![gambar 18](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/blob/main/Image/Install%20Fedora%2038/gambar%2018.png)
+
+* Selanjutnya untuk mengupdate sistem Fedora silahkan buka terminal dan jalankan update dan jika diminta memasukan password maka masukan password user yang digunakan
+  * `sudo dnf update`
+
+* Kemudian untuk menambahkan minimise dan maximise install gnome-tweaks
+  * `sudo dnf install gnome-tweaks`
