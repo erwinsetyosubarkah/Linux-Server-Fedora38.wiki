@@ -45,3 +45,9 @@
 
   * Pada halaman Privacy pilih "Next"
     * ![gambar 13](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/blob/main/Image/Install%20Fedora%2038/gambar%2013.png)
+
+  * Kemudian pilih "Enable Third-Party Repositories" dan pilih "Next"
+    * ![gambar 14](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/blob/main/Image/Install%20Fedora%2038/gambar%2014.png)
+
+  * Isikan Form Fullname dan Username sesuai keinginan kemudian pilih "Next"
+    * ![gambar 15](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/blob/main/Image/Install%20Fedora%2038/gambar%2015.png)
