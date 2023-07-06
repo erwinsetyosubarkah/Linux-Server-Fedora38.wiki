@@ -10,8 +10,12 @@
 
   * Pilih "Start Fedora-Workstation-Live 38" kemudian Enter
      * ![gambar 1](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/blob/main/Image/Install%20Fedora%2038/gambar%201.png)
-  * Pilih "Install Fedora..." kemudian Enter
+  * Pilih "Install Fedora..."
      * ![gambar 2](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/blob/main/Image/Install%20Fedora%2038/gambar%202.png)
-  * Pilih bahasa pada saat instalasi berlangsung _(dalam hal ini saya menggunakan English US)_ kemudian pilih Continue kemudian Enter
+  * Pilih bahasa pada saat instalasi berlangsung _(dalam hal ini saya menggunakan English US)_ kemudian pilih Continue
      * ![gambar 3](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/blob/main/Image/Install%20Fedora%2038/gambar%203.png)
+  * Pilih "Installation Destination" untuk mendefinisikan fedora akan diinstall di disk mana dan untuk melakukan partisi
+     * ![gambar 4](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/blob/main/Image/Install%20Fedora%2038/gambar%204.png)
+  * Pada bagian ini anda diminta untuk menentukan lokasi dimana fedora akan diinstalasi dan membuat partisi dalam hal ini saya pilih "Automatic" kemudian pilih "Done"
+     * ![gambar 5](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/blob/main/Image/Install%20Fedora%2038/gambar%205.png)
 
