@@ -25,3 +25,6 @@
 
   * Selanjutnya Pilih "Time & Date" untuk melakukan setting timezone
      * ![gambar 6](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/blob/main/Image/Install%20Fedora%2038/gambar%206.png)
+
+  * Atur timezone sesuai lokasi lalu pilih "Done"
+     * ![gambar 7](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/blob/main/Image/Install%20Fedora%2038/gambar%207.png)
