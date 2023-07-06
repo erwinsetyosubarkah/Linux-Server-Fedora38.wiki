@@ -33,3 +33,8 @@
      * ![gambar 8](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/blob/main/Image/Install%20Fedora%2038/gambar%208.png)
 
      * ![gambar 9](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/blob/main/Image/Install%20Fedora%2038/gambar%209.png)
+
+  * Pilih "Finish Installation"
+     * ![gambar 10](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/blob/main/Image/Install%20Fedora%2038/gambar%2010.png)
+
+  * Lalu restart Komputer dan cabut usb bootable atau DVD bootable kemudian booting via Hardisk/SSD
