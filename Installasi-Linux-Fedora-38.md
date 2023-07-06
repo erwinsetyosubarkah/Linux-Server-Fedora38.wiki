@@ -8,5 +8,7 @@
 
 * Selanjutnya ikuti langkah berikut
 
-  1. Pilih "Start Fedora-Workstation-Live 38" kemudian Enter
+  * 1. Pilih "Start Fedora-Workstation-Live 38" kemudian Enter  1. Pilih "Start Fedora-Workstation-Live 38" kemudian Enter
+     * ![gambar 1](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/blob/main/Image/Install%20Fedora%2038/gambar%201.png)
+  * 2. Pilih "Start Fedora-Workstation-Live 38" kemudian Enter  1. Pilih "Start Fedora-Workstation-Live 38" kemudian Enter
      * ![gambar 1](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/blob/main/Image/Install%20Fedora%2038/gambar%201.png)
