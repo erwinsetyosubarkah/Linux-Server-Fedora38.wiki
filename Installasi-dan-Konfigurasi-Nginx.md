@@ -175,3 +175,32 @@ Paket server web Nginx dilengkapi dengan blok server default dengan nama default
   ```
   try_files $uri $uri/ =404;
   ```
+
+  <br>Pastikan untuk menyimpan file sebelum keluar. Setelah semua perubahan dilakukan, file konfigurasi akan muncul sebagai berikut:
+  ![gambar 5](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/blob/main/Image/Install%20dan%20Konfigurasi%20Nginx/gambar%205.jpg)
+
+* Ulangi proses untuk blok server kedua sambil mengubah detail agar sesuai dengan **_website2.com_**.
+
+  <br>Ini termasuk menyalin file konfigurasi default dengan perintah:
+  ```
+  sudo cp /etc/nginx/conf.d/default.conf /etc/nginx/sites-available/website2.com.conf
+  ```
+
+  <br>Diikuti dengan membuka file dengan editor teks:
+  ```
+  sudo vi /etc/nginx/sites-available/website2.com.conf
+  ```
+
+  Edit konten dengan cara berikut:
+  ```
+  server name website2.com www.website2.com;
+  ```
+
+  ```
+  try_files $uri $uri/ =404;
+  ```
+
+  ```
+  root /var/www/website2.com/html;
+  ```
+  
