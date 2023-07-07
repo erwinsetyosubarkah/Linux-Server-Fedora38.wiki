@@ -111,3 +111,20 @@ Sebelum kita menyiapkan host virtual untuk dua domain, kita perlu membuat dua di
 <br>_**Sites-enabled**_ direktori yang akan memberi tahu Nginx tautan mana yang akan dipublikasikan dan mana yang memblokir berbagi konten dengan pengunjung.
 
 * Gunakan perintah mkdir untuk membuat direktori baru menggunakan perintah:
+  ```
+  sudo mkdir /etc/nginx/sites-available
+  ```
+  ```
+  sudo mkdir /etc/nginx/sites-enabled
+  ```
+
+* Kemudian, buka file konfigurasi Nginx dan modifikasi dengan menambahkan direktori yang mendukung situs:
+  ```
+  sudo vi /etc/nginx/nginx.conf
+  ```
+
+* Di dalam blok http, tambahkan dua baris berikut:
+  ```
+  include /etc/nginx/sites-enabled/*.conf;
+  server_names_hash_bucket_size 64;
+  ```
