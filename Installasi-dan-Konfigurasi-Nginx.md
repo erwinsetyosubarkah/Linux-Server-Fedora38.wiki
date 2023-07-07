@@ -128,6 +128,7 @@ Sebelum kita menyiapkan host virtual untuk dua domain, kita perlu membuat dua di
   include /etc/nginx/sites-enabled/*.conf;
   server_names_hash_bucket_size 64;
   ```
+  ![gambar 3](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/blob/main/Image/Install%20dan%20Konfigurasi%20Nginx/gambar%203.jpg)
   Sementara baris pertama menginstruksikan Nginx untuk memeriksa direktori yang mengaktifkan situs, baris kedua meningkatkan berapa banyak memori yang dicadangkan untuk memeriksa beberapa nama domain.
 
 * Simpan file dan keluar.
@@ -153,3 +154,16 @@ Paket server web Nginx dilengkapi dengan blok server default dengan nama default
   ```
   sudo vi /etc/nginx/sites-available/website1.com.conf
   ```
+
+  Konten file akan muncul seperti pada gambar di bawah ini:
+  ![gambar 4](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/blob/main/Image/Install%20dan%20Konfigurasi%20Nginx/gambar%204.jpg)
+
+* Ada tiga (3) baris yang perlu Anda edit dalam file:
+  Nama_server harus sesuai dengan nama domain situs web pertama Anda. Pastikan untuk menyertakan alamat dengan dan tanpa www. awalan. Dengan demikian server akan mengenali kedua jenis permintaan dari pengunjung dan mengarahkan mereka ke konten yang sama.
+
+  Dalam contoh kami, nama_server akan menjadi:
+  ```
+  server name website1.com www.website1.com;
+  ```
+
+  
