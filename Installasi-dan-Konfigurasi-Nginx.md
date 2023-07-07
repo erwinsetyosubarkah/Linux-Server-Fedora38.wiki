@@ -159,11 +159,19 @@ Paket server web Nginx dilengkapi dengan blok server default dengan nama default
   ![gambar 4](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/blob/main/Image/Install%20dan%20Konfigurasi%20Nginx/gambar%204.jpg)
 
 * Ada tiga (3) baris yang perlu Anda edit dalam file:
-  Nama_server harus sesuai dengan nama domain situs web pertama Anda. Pastikan untuk menyertakan alamat dengan dan tanpa www. awalan. Dengan demikian server akan mengenali kedua jenis permintaan dari pengunjung dan mengarahkan mereka ke konten yang sama.
+  <br>Nama_server harus sesuai dengan nama domain situs web pertama Anda. Pastikan untuk menyertakan alamat dengan dan tanpa www. awalan. Dengan demikian server akan mengenali kedua jenis permintaan dari pengunjung dan mengarahkan mereka ke konten yang sama.
 
-  Dalam contoh kami, nama_server akan menjadi:
+  <br>Dalam contoh kami, nama_server akan menjadi:
   ```
   server name website1.com www.website1.com;
   ```
 
-  
+  <br>Ubah direktori root agar bertepatan dengan website1.com menggunakan perintah:
+  ```
+  root /var/www/website1.com/html;
+  ```
+
+  <br>Tambahkan perintah try_files dengan kesalahan 404 untuk contoh ketika server menerima permintaan untuk file dan direktori yang tidak dapat dilacak:
+  ```
+  try_files $uri $uri/ =404;
+  ```
