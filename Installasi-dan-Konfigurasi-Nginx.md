@@ -203,4 +203,14 @@ Paket server web Nginx dilengkapi dengan blok server default dengan nama default
   ```
   root /var/www/website2.com/html;
   ```
-  
+  ![gambar 6](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/blob/main/Image/Install%20dan%20Konfigurasi%20Nginx/gambar%206.jpg)
+
+### Step 5 : Aktifkan File Blok Server
+<br>Untuk mengaktifkan file host virtual, buat tautan simbolis di direktori yang mengaktifkan situs dengan perintah:
+```
+sudo ln -s /etc/nginx/sites-available/website1.com.conf /etc/nginx/sites-enabled/website1.com.conf
+```
+
+```
+sudo ln -s /etc/nginx/sites-available/website2.com.conf /etc/nginx/sites-enabled/website2.com.conf
+```
