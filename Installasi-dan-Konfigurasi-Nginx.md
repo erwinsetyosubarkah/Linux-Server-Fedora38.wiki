@@ -214,3 +214,38 @@ sudo ln -s /etc/nginx/sites-available/website1.com.conf /etc/nginx/sites-enabled
 ```
 sudo ln -s /etc/nginx/sites-available/website2.com.conf /etc/nginx/sites-enabled/website2.com.conf
 ```
+<br>Agar perubahan terjadi, pastikan untuk me-restart Nginx:
+```
+sudo systemctl restart nginx
+```
+
+### Step 6 : Konfigurasi File Host
+<br>Jika Anda menggunakan domain contoh alih-alih yang berfungsi, ubah file host untuk mengalihkan permintaan ke server pribadi virtual (VPS) yang telah Anda buat.
+
+* Buka file host di editor teks:
+  ```
+  sudo vi /etc/hosts
+  ```
+* Edit dua baris berikut di bawah konten yang ada, sambil menentukan alamat IP VPS:
+  ```
+  ip_address website1.com
+  ip_address website2.com
+  ```
+* Simpan dan keluar dari file.
+
+### Step 7 : Verifikasi Penyiapan Blok Server
+<br>Untuk memverifikasi penyiapan blok server, navigasikan ke situs web yang Anda buat untuk dihosting di blok server.
+
+<br>Buka browser dan ketik URL domain pertama:
+```
+www.website1.com
+```
+![gambar 7](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/blob/main/Image/Install%20dan%20Konfigurasi%20Nginx/gambar%207.jpg)
+
+<br>Buka browser dan ketik URL domain kedua:
+```
+www.website2.com
+```
+![gambar 8](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/blob/main/Image/Install%20dan%20Konfigurasi%20Nginx/gambar%208.jpg)
+
+<br>Anda akan melihat konten yang dibuat untuk halaman demo di Langkah 2.
