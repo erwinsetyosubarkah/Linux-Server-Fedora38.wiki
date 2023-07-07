@@ -128,5 +128,28 @@ Sebelum kita menyiapkan host virtual untuk dua domain, kita perlu membuat dua di
   include /etc/nginx/sites-enabled/*.conf;
   server_names_hash_bucket_size 64;
   ```
+  Sementara baris pertama menginstruksikan Nginx untuk memeriksa direktori yang mengaktifkan situs, baris kedua meningkatkan berapa banyak memori yang dicadangkan untuk memeriksa beberapa nama domain.
 
-* 
+* Simpan file dan keluar.
+
+* Verifikasi file konfigurasi Nginx setelah melakukan perubahan apa pun untuk memastikan sintaksnya benar. Melakukannya dapat membantu menghindari kemungkinan kesalahan di masa mendatang.
+
+  Uji file dengan perintah berikut:
+  ```
+  sudo nginx --t
+  ```
+  Namun, jika menemukan masalah dalam sintaks, output menentukan di mana kesalahannya dan bagaimana cara kembali dan memperbaikinya.
+
+
+### Step 4 : Buat File Blok Server
+Paket server web Nginx dilengkapi dengan blok server default dengan nama default.conf. Karena Anda perlu membuat blok server untuk setiap domain, cara termudah untuk melakukannya adalah dengan menyalin template yang ada dan memodifikasi spesifikasinya.
+
+* Buat host virtual untuk situs web pertama dengan perintah cp untuk membuat salinan persis dari file tersebut:
+  ```
+  sudo cp /etc/nginx/conf.d/default.conf /etc/nginx/sites-available/website1.com.conf
+  ```
+
+* Buka file kloning dengan editor teks dengan perintah berikut:
+  ```
+  sudo vi /etc/nginx/sites-available/website1.com.conf
+  ```
