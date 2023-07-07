@@ -23,7 +23,7 @@
 ***
 ### Membuat Virtual Hosts pada Nginx
 ***
-### Step 1
+### Step 1 : Buat Struktur Direktori
 
 * Nginx Virtual Host dapat mengembangkan banyak situs web pada satu mesin. Karena setiap situs web memiliki dokumentasi situs individual, Kita perlu membuat struktur direktori individual untuk menyimpan data.
 * Setiap blok server harus memiliki direktori di dalam root dokumen (dalam hal ini didefinisikan ke direktori **_/var/www_**).
@@ -44,5 +44,9 @@
 * Terakhir, berikan izin membaca untuk semua file di dalam direktori **_/var/www_** menggunakan perintah chmod:
   * `sudo chmod -R 755 /var/www`
 
-### Step 2
+### Step 2 : Buat Halaman Demo untuk Virtual Host
+
+* Langkah selanjutnya adalah membuat konten yang ingin Anda tampilkan di situs web yang dihosting di blok server Nginx. Cara termudah untuk mengilustrasikan prosesnya adalah dengan membuat halaman index.html untuk dua domain yang disebutkan sebelumnya.
+* Gunakan editor teks Linux pilihan Anda untuk membuat dan membuka file index.html untuk situs web pertama. Dalam contoh ini, kami menggunakan Vi (tetapi Nano atau lainnya juga berfungsi dengan baik):
+  * `vi /var/www/website1.com/html/index.html`
 
