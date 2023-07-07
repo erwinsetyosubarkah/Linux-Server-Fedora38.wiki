@@ -18,3 +18,11 @@
 
 * Test juga dengan menggunakan browser dengan mengakses url -> localhost 
   * ![gambar 2](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/blob/main/Image/Install%20dan%20Konfigurasi%20Nginx/gambar%202.png)
+
+
+***
+### Membuat Virtual Hosts pada Nginx
+***
+* Nginx Virtual Host dapat mengembangkan banyak situs web pada satu mesin. Karena setiap situs web memiliki dokumentasi situs individual, Kita perlu membuat struktur direktori individual untuk menyimpan data.
+* Setiap blok server harus memiliki direktori di dalam root dokumen (dalam hal ini didefinisikan ke direktori /var/www).
+* Panduan ini menunjukkan cara membuat host virtual untuk dua server (website1.com dan website2.com). Kita dapat menyesuaikan konfigurasi dan menyesuaikan untuk sumber daya masing-masing.
