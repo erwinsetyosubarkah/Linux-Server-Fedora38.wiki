@@ -102,3 +102,12 @@
   <html>
 
 * Sekali lagi, simpan dan keluar dari file.
+
+
+### Step 3: Siapkan Environment untuk File Blok Server
+
+Sebelum kita menyiapkan host virtual untuk dua domain, kita perlu membuat dua direktori:
+<br>_**Sites-available**_ direktori untuk menyimpan blok server.
+<br>_**Sites-enabled**_ direktori yang akan memberi tahu Nginx tautan mana yang akan dipublikasikan dan mana yang memblokir berbagi konten dengan pengunjung.
+
+* Gunakan perintah mkdir untuk membuat direktori baru menggunakan perintah:
