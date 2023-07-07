@@ -33,3 +33,8 @@
 * Kemudian, buat satu untuk situs web kedua dengan mengetik:
   * `sudo mkdir -p /var/www/website2.com/html`
 
+* Selanjutnya, ubah kepemilikan file sehingga nginx dapat menambah, menghapus, atau memodifikasi file di direktori.
+  * `sudo chown -R apache:apache /var/www/website1.com/html`
+
+* Ulangi proses untuk direktori web kedua (pastikan untuk mengubah nama domain) dengan mengetik
+  * `sudo chown -R apache:apache /var/www/website2.com/html`
