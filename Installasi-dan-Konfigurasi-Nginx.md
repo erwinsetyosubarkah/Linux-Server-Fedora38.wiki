@@ -76,10 +76,10 @@
   ````html 
   <html>
     <head>
-      <title>Welcome to our first website!</title>
+      <title>Selamat datang di website pertama kami!</title>
     <head>
     <body>
-      <h1>Great work! You have created the website1.com server block.</h1>
+      <h1>Kerja Bagus! Kamu telah membuat website1.com server block.</h1>
     <body>
   <html>
 
@@ -94,10 +94,10 @@
   ````html
   <html>
     <head>
-      <title>Welcome to our second website!</title>
+      <title>Selamat datang di website kedua kami!</title>
     <head>
     <body>
-      <h1>Great work! You have created the website2.com server block.</h1>
+      <h1>Kerja Bagus! Kamu telah membuat website2.com server block.</h1>
     <body>
   <html>
 
@@ -128,3 +128,5 @@ Sebelum kita menyiapkan host virtual untuk dua domain, kita perlu membuat dua di
   include /etc/nginx/sites-enabled/*.conf;
   server_names_hash_bucket_size 64;
   ```
+
+* 
