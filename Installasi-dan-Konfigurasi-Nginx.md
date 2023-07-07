@@ -24,5 +24,5 @@
 ### Membuat Virtual Hosts pada Nginx
 ***
 * Nginx Virtual Host dapat mengembangkan banyak situs web pada satu mesin. Karena setiap situs web memiliki dokumentasi situs individual, Kita perlu membuat struktur direktori individual untuk menyimpan data.
-* Setiap blok server harus memiliki direktori di dalam root dokumen (dalam hal ini didefinisikan ke direktori /var/www).
-* Panduan ini menunjukkan cara membuat host virtual untuk dua server (website1.com dan website2.com). Kita dapat menyesuaikan konfigurasi dan menyesuaikan untuk sumber daya masing-masing.
+* Setiap blok server harus memiliki direktori di dalam root dokumen (dalam hal ini didefinisikan ke direktori **_/var/www_**).
+* Panduan ini menunjukkan cara membuat host virtual untuk dua server (_**website1.com**_ dan _**website2.com**_). Kita dapat menyesuaikan konfigurasi dan menyesuaikan untuk sumber daya masing-masing.
