@@ -11,3 +11,10 @@
 
 * Untuk membuat nginx selalu dijalankan saat booting gunakan perintah berikut:
   * `sudo systemctl enable nginx`
+
+* Untuk melihat apakah web server nginx sudah berjalan normal jalankan perintah berikut:
+  * `sudo systemctl status nginx`
+  * ![gambar 1](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/blob/main/Image/Install%20dan%20Konfigurasi%20Nginx/gambar%201.png)
+
+* Test juga dengan menggunakan browser dengan mengakses url -> localhost 
+  * ![gambar 2](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/blob/main/Image/Install%20dan%20Konfigurasi%20Nginx/gambar%202.png)
