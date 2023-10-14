@@ -64,6 +64,11 @@
     ```
     sudo cp /usr/local/php81/etc/php-fpm.conf.default /usr/local/php81/etc/php-fpm.conf
     ```
+
+  * Copy www.conf.default dari folder etc/php-fpm.d destinasi install ke folder etc/php-fpm.d destinasi install menjadi www.conf 
+    ```
+    sudo cp /usr/local/php81/etc/php-fpm.d/www.conf.default /usr/local/php81/etc/php-fpm.d/www.conf
+    ```
    
   * Cek php version 
     ```
@@ -81,10 +86,13 @@
     ```
 
   * Setting access port untuk php 81 misalkan port 9081
-    silahkan buka file
+    silahkan buka file www.conf
     ```
-    sudo rm -r php-8.1.24
+    sudo vi /usr/local/php81/etc/php-fpm.d/www.conf
     ```
+
+  * Kemudian rubah baris berikut ini
+    gambar 1
 
 ## Step 3: Download dan install php 7.3
    * Download PHP 7.3 di php.net
@@ -134,6 +142,11 @@
     sudo cp /usr/local/php73/etc/php-fpm.conf.default /usr/local/php73/etc/php-fpm.conf
     ```
 
+  * Copy www.conf.default dari folder etc/php-fpm.d destinasi install ke folder etc/php-fpm.d destinasi install menjadi www.conf 
+    ```
+    sudo cp /usr/local/php73/etc/php-fpm.d/www.conf.default /usr/local/php73/etc/php-fpm.d/www.conf
+    ```
+
   * Cek php version 
     ```
     /usr/local/php73/bin/php -v
@@ -148,6 +161,15 @@
     ```
     sudo rm -r php-7.3.27
     ```
+  * Setting access port untuk php 73 misalkan port 9073
+    silahkan buka file www.conf
+    ```
+    sudo vi /usr/local/php73/etc/php-fpm.d/www.conf
+    ```
+
+  * Kemudian rubah baris berikut ini
+    gambar 2
+
 
 ## Step 4: Konfigurasi vhost pada web server nginx dan membuat symlink
 
