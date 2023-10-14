@@ -60,6 +60,16 @@
     /usr/local/php81/bin/php -v
     ```
 
+  * Jika sudah berhasil silahkan keluar dari folder php-8.1.24 (mundur satu tingkat directori/folder)
+    ```
+    cd ..
+    ```
+
+  * Lalu hapus folder php-8.1.24 yang sudah tidak digunakan
+    ```
+    sudo rm -r php-8.1.24
+    ```
+
 ## Step 3: Download dan install php 7.3
    * Download PHP 7.3 di php.net
      ```
@@ -100,5 +110,15 @@
 
   * Cek php version 
     ```
-    /usr/local/php81/bin/php -v
+    /usr/local/php73/bin/php -v
+    ```
+
+  * Jika sudah berhasil silahkan keluar dari folder php-7.3.27 (mundur satu tingkat directori/folder)
+    ```
+    cd ..
+    ```
+
+  * Lalu hapus folder php-7.3.27 yang sudah tidak digunakan
+    ```
+    sudo rm -r php-7.3.27
     ```
