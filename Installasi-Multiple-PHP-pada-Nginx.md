@@ -23,5 +23,13 @@
      sudo dnf install php php-common php-fpm
      ```
      ```
-     sudo dnf install php-mysql php-pecl-memcache php-pecl-memcached php-gd php-mbstring php-mcrypt php-xml php-pecl-apc php-cli php-pear php-pdo
+     sudo dnf install php-mysql php-pecl-memcache php-pecl-memcached php-gd php-mbstring php-mcrypt php-xml php-cli php-pear php-pdo
+     ```
+
+   * install php 7.3
+     ```
+     sudo dnf install php73 php73-php-common php73-php-fpm
+     ```
+     ```
+     sudo dnf install php73-php-mysql php73-php-pecl-memcache php73-php-pecl-memcached php73-php-gd php73-php-mbstring php73-php-mcrypt php73-php-xml php73-php-cli php73-php-pear php73-php-pdo
      ```
