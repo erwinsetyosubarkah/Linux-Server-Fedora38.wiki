@@ -97,7 +97,7 @@
     ```
 
   * Kemudian rubah baris berikut ini
-    gambar 1
+    ![gambar 1](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/blob/main/Image/Installasi%20Multiple%20PHP%20pada%20Nginx/gambar%201.png)
 
 ## Step 3: Download dan install php 7.3
    * Download PHP 7.3 di php.net
@@ -178,13 +178,22 @@
     ```
 
   * Kemudian rubah baris berikut ini
-    gambar 2
+    ![gambar 2](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/blob/main/Image/Installasi%20Multiple%20PHP%20pada%20Nginx/gambar%202.png)
 
 
 ## Step 4: Konfigurasi vhost pada web server nginx dan membuat symlink
 
-  * Melakukan konfigurasi
+  * Melakukan konfigurasi conf nginx untuk website1.com dan website2.com (lihat cara membuatnya di [Instalasi dan Konfigurasi Nginx](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/wiki/Installasi-dan-Konfigurasi-Nginx)
+  * Buka file website1.com.conf pada folder /etc/nginx/sites-available/
     ```
-    sudo rm -r php-7.3.27
+    sudo vi /etc/nginx/sites-available/website1.com.conf
     ```
-   
+  * Tambahkan baris berikut untuk membuat block vhost website1 menggunakan php81 melalui port 9081
+    ![gambar 3](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/blob/main/Image/Installasi%20Multiple%20PHP%20pada%20Nginx/gambar%203.png)
+
+  * Buka file website1.com.conf pada folder /etc/nginx/sites-available/
+    ```
+    sudo vi /etc/nginx/sites-available/website2.com.conf
+    ```
+  * Tambahkan baris berikut untuk membuat block vhost website1 menggunakan php73 melalui port 9073
+    ![gambar 4](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/blob/main/Image/Installasi%20Multiple%20PHP%20pada%20Nginx/gambar%204.png)
