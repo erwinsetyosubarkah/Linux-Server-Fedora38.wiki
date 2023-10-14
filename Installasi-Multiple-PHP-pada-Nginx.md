@@ -54,3 +54,51 @@
      ```
      sudo make install
      ```
+
+  * Cek php version 
+    ```
+    /usr/local/php81/bin/php -v
+    ```
+
+## Step 3: Download dan install php 7.3
+   * Download PHP 7.3 di php.net
+     ```
+     sudo wget https://museum.php.net/php7/php-7.3.27.tar.gz
+     ```
+    
+   * Extarct paket php-7.3.27.tar.gz
+     ```
+     sudo tar -zxf php-7.3.27.tar.gz
+     ```
+
+   * Buat folder untuk menampung destinasi install modul php 7.3 di /usr/local
+     ```
+     sudo mkdir /usr/local/php73
+     ```
+
+   * Hapus paket php-7.3.27.tar.gz yang yang telah diextract tadi
+     ```
+     sudo rm php-7.3.27.tar.gz
+     ```
+
+   * Masuk ke folder hasil extract
+     ```
+     cd php-7.3.27
+     ```
+
+   * Lakukan konfigurasi dengan perintah ./configure --prefix=/usr/local/php73
+     --prefix digunakan untuk mendefinisikan lokasi destinasi php73 akan diinstall
+     ```
+     sudo ./configure --prefix=/usr/local/php73
+     ```
+     ```
+     sudo make
+     ```
+     ```
+     sudo make install
+     ```
+
+  * Cek php version 
+    ```
+    /usr/local/php81/bin/php -v
+    ```
