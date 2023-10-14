@@ -199,3 +199,22 @@
     ![gambar 4](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/blob/main/Image/Installasi%20Multiple%20PHP%20pada%20Nginx/gambar%204.png)
 
 
+## Step 5: Testing
+
+  * Cek status nginx
+    ```
+    sudo systemctl status nginx.service
+    ```
+  * Perhatikan status nginx 
+    ![gambar 5](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/blob/main/Image/Installasi%20Multiple%20PHP%20pada%20Nginx/gambar%205.png)
+
+  * Jika status nginx 'Active' maka restart nginx
+    ```
+    sudo systemctl restart nginx.service
+    ```
+
+  * Tapi jika status nginx 'Inactive' maka start nginx
+    ```
+    sudo systemctl start nginx.service
+    ```
+
