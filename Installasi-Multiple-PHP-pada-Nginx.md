@@ -6,8 +6,22 @@
      sudo dnf update -y
      ```
 
-## Step 2: Tambahkan Repositori REMI
+## Step 2: Tambahkan Repositori REMI dan Enable Modul PHP
    * Untuk menambahkan repositori REMI ke sistem Fedora Anda, jalankan perintah yang diberikan di bawah ini.
      ```
-     dnf install https://rpms.remirepo.net/fedora/remi-release-$(rpm -E %fedora).rpm
+     sudo dnf install https://rpms.remirepo.net/fedora/remi-release-$(rpm -E %fedora).rpm
+     ```
+
+   * Enable Modul PHP 7.3 dan 8.1
+     default php 8.1
+     ```
+     sudo dnf module enable php:remi-8.1
+     ```
+
+   * install php 8.1
+     ```
+     sudo dnf install php php-common php-fpm
+     ```
+     ```
+     sudo dnf install php-mysql php-pecl-memcache php-pecl-memcached php-gd php-mbstring php-mcrypt php-xml php-pecl-apc php-cli php-pear php-pdo
      ```
