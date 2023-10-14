@@ -261,6 +261,16 @@
   * Tambahkan baris berikut untuk membuat block vhost website1 menggunakan php73 melalui port 9073
     ![gambar 4](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/blob/main/Image/Installasi%20Multiple%20PHP%20pada%20Nginx/gambar%204.png)
 
+  * Untuk membuat symlink global dengan membuat symlink di folder /usr/local/bin
+    ```
+    sudo ln -s /usr/local/php81/bin/php /usr/local/bin/php81
+    sudo ln -s /usr/local/php73/bin/php /usr/local/bin/php73
+    ```
+  * Maka setelah itu kita bisa menjalankan php81 dan php73 dari folder manapun contohnya seperti berikut
+    ```
+    php81 -v
+    php73 -v
+    ```
 
 ## Step 5: Testing
 
