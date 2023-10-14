@@ -28,9 +28,9 @@
      sudo tar -zxf php-8.1.24.tar.gz
      ```
 
-   * Buat folder untuk menampung semua versi modul php di /etc
+   * Buat folder untuk menampung destinasi install modul php 8.1 di /usr/local
      ```
-     sudo mkdir /etc/all-php
+     sudo mkdir /usr/local/php81
      ```
 
    * Hapus paket php-8.1.24.tar.gz yang yang telah diextract tadi
@@ -38,19 +38,15 @@
      sudo rm php-8.1.24.tar.gz
      ```
 
-   * Pindahkan folder hasil extract paket ke folder /etc/all-php yang telah dibuat
+   * Masuk ke folder hasil extract
      ```
-     sudo mv php-8.1.24 /etc/all-php
-     ```
-
-   * Masuk ke folder hasil extract yang telah dipindah ke /etc/all-php
-     ```
-     cd /etc/all-php/php-8.1.24
+     cd php-8.1.24
      ```
 
-   * Lakukan konfigurasi dengan perintah ./configure
+   * Lakukan konfigurasi dengan perintah ./configure --prefix=/usr/local/php81
+     --prefix digunakan untuk mendefinisikan lokasi destinasi php81 akan diinstall
      ```
-     sudo ./configure
+     sudo ./configure --prefix=/usr/local/php81
      ```
      ```
      sudo make
