@@ -46,7 +46,7 @@
    * Lakukan konfigurasi dengan perintah ./configure --prefix=/usr/local/php81
      --prefix digunakan untuk mendefinisikan lokasi destinasi php81 akan diinstall
      ```
-     sudo ./configure --prefix=/usr/local/php81
+     sudo ./configure --prefix=/usr/local/php81 --enable-fpm
      ```
      ```
      sudo make
@@ -55,6 +55,11 @@
      sudo make install
      ```
 
+  * Copy php.ini-production dari folder hasil extract ke folder lib pada folder destinasi install 
+    ```
+    cp php.ini-production /usr/local/php81/lib/php.ini
+    ```
+   
   * Cek php version 
     ```
     /usr/local/php81/bin/php -v
@@ -66,6 +71,12 @@
     ```
 
   * Lalu hapus folder php-8.1.24 yang sudah tidak digunakan
+    ```
+    sudo rm -r php-8.1.24
+    ```
+
+  * Setting access port untuk php 81 misalkan port 9081
+    silahkan buka file
     ```
     sudo rm -r php-8.1.24
     ```
@@ -99,7 +110,7 @@
    * Lakukan konfigurasi dengan perintah ./configure --prefix=/usr/local/php73
      --prefix digunakan untuk mendefinisikan lokasi destinasi php73 akan diinstall
      ```
-     sudo ./configure --prefix=/usr/local/php73
+     sudo ./configure --prefix=/usr/local/php73 --enable-fpm
      ```
      ```
      sudo make
@@ -107,6 +118,11 @@
      ```
      sudo make install
      ```
+
+  * Copy php.ini-production dari folder hasil extract ke folder lib pada folder destinasi install 
+    ```
+    cp php.ini-production /usr/local/php81/lib/php.ini
+    ```
 
   * Cek php version 
     ```
@@ -122,3 +138,11 @@
     ```
     sudo rm -r php-7.3.27
     ```
+
+## Step 4: Konfigurasi vhost pada web server nginx dan membuat symlink
+
+  * Melakukan konfigurasi
+    ```
+    sudo rm -r php-7.3.27
+    ```
+   
