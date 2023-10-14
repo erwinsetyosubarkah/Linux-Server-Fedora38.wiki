@@ -3,7 +3,7 @@
 ## Step 1: Update Fedora system
    * Dapatkan pembaruan terkini untuk paket-paket yang sedang diinstal.
      ```
-     dnf update -y
+     sudo dnf update -y
      ```
 
 ## Step 2: Tambahkan Repositori REMI
