@@ -57,7 +57,12 @@
 
   * Copy php.ini-production dari folder hasil extract ke folder lib pada folder destinasi install 
     ```
-    cp php.ini-production /usr/local/php81/lib/php.ini
+    sudo cp php.ini-production /usr/local/php81/lib/php.ini
+    ```
+
+  * Copy php-fpm.conf.default dari folder etc destinasi install ke folder etc destinasi install menjadi php-fpm.conf 
+    ```
+    sudo cp /usr/local/php81/etc/php-fpm.conf.default /usr/local/php81/etc/php-fpm.conf
     ```
    
   * Cek php version 
@@ -121,7 +126,12 @@
 
   * Copy php.ini-production dari folder hasil extract ke folder lib pada folder destinasi install 
     ```
-    cp php.ini-production /usr/local/php81/lib/php.ini
+    sudo cp php.ini-production /usr/local/php73/lib/php.ini
+    ```
+
+  * Copy php-fpm.conf.default dari folder etc destinasi install ke folder etc destinasi install menjadi php-fpm.conf 
+    ```
+    sudo cp /usr/local/php73/etc/php-fpm.conf.default /usr/local/php73/etc/php-fpm.conf
     ```
 
   * Cek php version 
