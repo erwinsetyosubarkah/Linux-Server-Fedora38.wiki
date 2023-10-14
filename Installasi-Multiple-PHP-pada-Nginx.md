@@ -75,6 +75,38 @@
     sudo cp /usr/local/php81/etc/php-fpm.d/www.conf.default /usr/local/php81/etc/php-fpm.d/www.conf
     ```
    
+  * Buat folder php-fpm
+    ```
+    sudo mkdir /usr/local/php81/var/run/php-fpm
+    ```
+  * Buat file php81-fpm.service
+    ```
+    sudo vi /usr/lib/systemd/system/php81-fpm.service
+    ```
+
+  * Berikut isi dari file php81-fpm.service
+    ```
+    [Unit]
+    Description=The PHP 8.1 FastCGI Process Manager
+    After=network.target
+
+    [Service]
+    Type=simple
+    PIDFile=/usr/local/php81/var/run/php-fpm/php-fpm.pid
+    ExecStart=/usr/local/php81/sbin/php-fpm --nodaemonize --fpm-config /usr/local/php81/etc/php-fpm.d/www.conf
+    ExecReload=/bin/kill -USR2 $MAINPID
+
+    [Install]
+    WantedBy=multi-user.target
+    ```
+  * Kemudian jalankan perintah berikut
+    ```
+    sudo systemctl daemon-reload
+    sudo systemctl enable php81-fpm.service
+    sudo systemctl start php81-fpm.service
+    sudo systemctl status php81-fpm.service
+    ```
+
   * Cek php version 
     ```
     /usr/local/php81/bin/php -v
@@ -156,6 +188,37 @@
     ```
     sudo cp /usr/local/php73/etc/php-fpm.d/www.conf.default /usr/local/php73/etc/php-fpm.d/www.conf
     ```
+
+  * Buat folder php-fpm
+    ```
+    sudo mkdir /usr/local/php73/var/run/php-fpm
+    ```
+  * Buat file php73-fpm.service
+    ```
+    sudo vi /usr/lib/systemd/system/php73-fpm.service
+    ```
+
+  * Berikut isi dari file php73-fpm.service
+    ```
+    [Unit]
+    Description=The PHP 7.3 FastCGI Process Manager
+    After=network.target
+
+    [Service]
+    Type=simple
+    PIDFile=/usr/local/php73/var/run/php-fpm/php-fpm.pid
+    ExecStart=/usr/local/php73/sbin/php-fpm --nodaemonize --fpm-config /usr/local/php73/etc/php-fpm.d/www.conf
+    ExecReload=/bin/kill -USR2 $MAINPID
+
+    [Install]
+    WantedBy=multi-user.target
+    ```
+  * Kemudian jalankan perintah berikut
+    ```
+    sudo systemctl daemon-reload
+    sudo systemctl enable php73-fpm.service
+    sudo systemctl start php73-fpm.service
+    sudo systemctl status php73-fpm.service
 
   * Cek php version 
     ```
