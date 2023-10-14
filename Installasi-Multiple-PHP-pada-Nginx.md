@@ -197,3 +197,5 @@
     ```
   * Tambahkan baris berikut untuk membuat block vhost website1 menggunakan php73 melalui port 9073
     ![gambar 4](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/blob/main/Image/Installasi%20Multiple%20PHP%20pada%20Nginx/gambar%204.png)
+
+
