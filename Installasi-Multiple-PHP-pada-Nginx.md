@@ -252,6 +252,20 @@
     sudo vi /etc/nginx/sites-available/website1.com.conf
     ```
   * Tambahkan baris berikut untuk membuat block vhost website1 menggunakan php81 melalui port 9081
+    ```
+    # pass the PHP scripts to FastCGI server listening on 127.0.0.1:9000
+    location ~ \.php$ {
+            root    /var/www/website1.com/html/;
+            fastcgi_pass   127.0.0.1:9081;
+            fastcgi_index  index.php;
+            fastcgi_param  SCRIPT_FILENAME  $document_root$fastcgi_script_name;
+            include         fastcgi_params;
+            include /etc/nginx/fastcgi_params;
+
+    }
+    ```
+
+  * Maka akan menjadi seperti gambar dibawah ini
     ![gambar 3](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/blob/main/Image/Installasi%20Multiple%20PHP%20pada%20Nginx/gambar%203.png)
 
   * Buka file website1.com.conf pada folder /etc/nginx/sites-available/
@@ -259,6 +273,20 @@
     sudo vi /etc/nginx/sites-available/website2.com.conf
     ```
   * Tambahkan baris berikut untuk membuat block vhost website1 menggunakan php73 melalui port 9073
+    ```
+    # pass the PHP scripts to FastCGI server listening on 127.0.0.1:9000
+    location ~ \.php$ {
+            root    /var/www/website2.com/html/;
+            fastcgi_pass   127.0.0.1:9073;
+            fastcgi_index  index.php;
+            fastcgi_param  SCRIPT_FILENAME  $document_root$fastcgi_script_name;
+            include         fastcgi_params;
+            include /etc/nginx/fastcgi_params;
+
+    }
+    ```
+
+  * Maka akan menjadi seperti gambar dibawah ini
     ![gambar 4](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/blob/main/Image/Installasi%20Multiple%20PHP%20pada%20Nginx/gambar%204.png)
 
   * Untuk membuat symlink global dengan membuat symlink di folder /usr/local/bin
