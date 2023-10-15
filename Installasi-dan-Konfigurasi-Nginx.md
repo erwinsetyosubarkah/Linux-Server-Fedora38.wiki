@@ -158,6 +158,25 @@ Paket server web Nginx dilengkapi dengan blok server default dengan nama default
   Konten file akan muncul seperti pada gambar di bawah ini:
   ![gambar 4](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/blob/main/Image/Install%20dan%20Konfigurasi%20Nginx/gambar%204.jpg)
 
+  ```
+  server {
+    listen  80;
+    
+    server_name example2.com www.example2.com;
+    
+    location / {
+        root  /var/www/example2.com/html;
+        index  index.html index.htm;
+        try_files $uri $uri/ =404;
+    }
+
+    error_page  500 502 503 504  /50x.html;
+    location = /50x.html {
+        root  /usr/share/nginx/html;
+    }
+  }
+  ```
+
 * Ada tiga (3) baris yang perlu Anda edit dalam file:
   <br>Nama_server harus sesuai dengan nama domain situs web pertama Anda. Pastikan untuk menyertakan alamat dengan dan tanpa www. awalan. Dengan demikian server akan mengenali kedua jenis permintaan dari pengunjung dan mengarahkan mereka ke konten yang sama.
 
