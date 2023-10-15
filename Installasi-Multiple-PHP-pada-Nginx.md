@@ -291,3 +291,13 @@
     sudo systemctl start nginx.service
     ```
 
+  * Jalankan perintah berikut untuk mengecek httpd_can_network_connect sudah on atau belum
+    ```
+    sudo getsebool -a | grep httpd
+    ```
+    gambar 6
+
+  * Perhatikan gambar diatas, jika httpd_can_network_connect sudah belum on maka jalankan perintah berikut
+    ```
+    sudo setsebool -P httpd_can_network_connect 1
+    ```
