@@ -6,7 +6,7 @@
 ## Step 2: Instalasi JDK 8
    * Buat folder untuk destinasi instalasi jdk8 dalam folder /usr/local/
      ```
-     sudo make /usr/local/jdk8
+     sudo mkdir /usr/local/jdk8
      ```
    * Extract file hasil download jdk8 yaitu file 
      ```
@@ -20,5 +20,20 @@
    * Lalu masuk ke folder hasil extract 
      ```
      sudo tar -zxf jdk-8u202-linux-x64
+     ```
+   
+   * Jalankan konfigurasi dan arahkan instalasi ke folder yang telah kita buat yaitu /usr/local/jdk8
+     ```
+     sudo ./configure --prefix=/usr/local/jdk8
+     ```
+
+   * Jalankan perintah make
+     ```
+     sudo make
+     ```
+
+   * Jalankan perintah make
+     ```
+     sudo make install
      ```
 
