@@ -143,21 +143,13 @@ Sebelum kita menyiapkan host virtual untuk dua domain, kita perlu membuat dua di
 
 
 ### Step 4 : Buat File Blok Server
-Paket server web Nginx dilengkapi dengan blok server default dengan nama default.conf. Karena Anda perlu membuat blok server untuk setiap domain, cara termudah untuk melakukannya adalah dengan menyalin template yang ada dan memodifikasi spesifikasinya.
 
-* Buat host virtual untuk situs web pertama dengan perintah cp untuk membuat salinan persis dari file tersebut:
-  ```
-  sudo cp /etc/nginx/conf.d/default.conf /etc/nginx/sites-available/website1.com.conf
-  ```
-
-* Buka file kloning dengan editor teks dengan perintah berikut:
+* Buat host virtual untuk situs web pertama dengan perintah:
   ```
   sudo vi /etc/nginx/sites-available/website1.com.conf
   ```
 
-  Konten file akan muncul seperti pada gambar di bawah ini:
-  ![gambar 4](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/blob/main/Image/Install%20dan%20Konfigurasi%20Nginx/gambar%204.jpg)
-
+* Kemudian isi dengan kode berikut :
   ```
   server {
     listen  80;
@@ -177,52 +169,14 @@ Paket server web Nginx dilengkapi dengan blok server default dengan nama default
   }
   ```
 
-* Ada tiga (3) baris yang perlu Anda edit dalam file:
-  <br>Nama_server harus sesuai dengan nama domain situs web pertama Anda. Pastikan untuk menyertakan alamat dengan dan tanpa www. awalan. Dengan demikian server akan mengenali kedua jenis permintaan dari pengunjung dan mengarahkan mereka ke konten yang sama.
-
-  <br>Dalam contoh kami, nama_server akan menjadi:
-  ```
-  server name website1.com www.website1.com;
-  ```
-
-  <br>Ubah direktori root agar bertepatan dengan website1.com menggunakan perintah:
-  ```
-  root /var/www/website1.com/html;
-  ```
-
-  <br>Tambahkan perintah try_files dengan kesalahan 404 untuk contoh ketika server menerima permintaan untuk file dan direktori yang tidak dapat dilacak:
-  ```
-  try_files $uri $uri/ =404;
-  ```
-
-  <br>Pastikan untuk menyimpan file sebelum keluar. Setelah semua perubahan dilakukan, file konfigurasi akan muncul sebagai berikut:
-  ![gambar 5](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/blob/main/Image/Install%20dan%20Konfigurasi%20Nginx/gambar%205.jpg)
-
 * Ulangi proses untuk blok server kedua sambil mengubah detail agar sesuai dengan **_website2.com_**.
 
-  <br>Ini termasuk menyalin file konfigurasi default dengan perintah:
-  ```
-  sudo cp /etc/nginx/conf.d/default.conf /etc/nginx/sites-available/website2.com.conf
-  ```
-
-  <br>Diikuti dengan membuka file dengan editor teks:
+  * Buat host virtual untuk situs web kedua dengan perintah: 
   ```
   sudo vi /etc/nginx/sites-available/website2.com.conf
   ```
 
-  Edit konten dengan cara berikut:
-  ```
-  server name website2.com www.website2.com;
-  ```
-
-  ```
-  try_files $uri $uri/ =404;
-  ```
-
-  ```
-  root /var/www/website2.com/html;
-  ```
-  ![gambar 6](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/blob/main/Image/Install%20dan%20Konfigurasi%20Nginx/gambar%206.jpg)
+  * isi dengan kode berikut:
   ```
   server {
     listen  80;
@@ -277,12 +231,12 @@ sudo systemctl restart nginx
 ```
 www.website1.com
 ```
-![gambar 7](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/blob/main/Image/Install%20dan%20Konfigurasi%20Nginx/gambar%207.jpg)
+![gambar 4](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/blob/main/Image/Install%20dan%20Konfigurasi%20Nginx/gambar%204.jpg)
 
 <br>Buka browser dan ketik URL domain kedua:
 ```
 www.website2.com
 ```
-![gambar 8](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/blob/main/Image/Install%20dan%20Konfigurasi%20Nginx/gambar%208.jpg)
+![gambar 5](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/blob/main/Image/Install%20dan%20Konfigurasi%20Nginx/gambar%205.jpg)
 
 <br>Anda akan melihat konten yang dibuat untuk halaman demo di Langkah 2.
