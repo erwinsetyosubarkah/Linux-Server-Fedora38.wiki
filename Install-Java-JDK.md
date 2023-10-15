@@ -16,7 +16,7 @@
      sudo rm jdk-8u202-linux-x64.tar.gz
      sudo rm jre-8u202-linux-x64.tar.gz
      ```
-## Step 2: Instalasi JDK 7 dan JRE 7
+## Step 3: Instalasi JDK 7 dan JRE 7
       * Extract file hasil download jdk7 dan jre7 yaitu file jdk-7u80-linux-x64.tar.gz dan jre-7u80-linux-x64.tar.gz arahkan ke folder /usr/local/
      ```
      sudo tar -zxf jdk-7u80-linux-x64.tar.gz -C /usr/local/
@@ -28,5 +28,15 @@
      sudo rm jdk-7u80-linux-x64.tar.gz
      sudo rm jre-7u80-linux-x64.tar.gz
      ```
+## Step 4: Membuat system environment variable 
 
-
+   * Berikut kita akan membuat variable environment default java dalam hal ini saya akan menggunakan jdk 8 dan jre 8 sebagai defaultnya
+   * Buka file /etc/profile
+     ```
+     sudo vi /etc/profile
+     ```
+   * kemudian tambahkan baris berikut
+     ```
+     JAVA_HOME=/usr/local/jdk-8u202/bin
+     export JAVA_HOME
+     ```
