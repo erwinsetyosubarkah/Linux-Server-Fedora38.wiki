@@ -240,3 +240,10 @@ www.website2.com
 ![gambar 5](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/blob/main/Image/Install%20dan%20Konfigurasi%20Nginx/gambar%205.jpg)
 
 <br>Anda akan melihat konten yang dibuat untuk halaman demo di Langkah 2.
+
+* Pada fedora agar website1 dan website2 bisa diakses dari luar atau dari pc lain maka harus membuka port http dan https secara public dengan kode berikut:
+  ```
+  sudo firewall-cmd --zone=public --permanent --add-service=http
+  sudo firewall-cmd --zone=public --permanent --add-service=https
+  sudo firewall-cmd --reload
+  ```
