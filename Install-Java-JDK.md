@@ -35,8 +35,37 @@
      ```
      sudo vi /etc/profile
      ```
-   * kemudian tambahkan baris berikut
+   * kemudian tambahkan baris berikut di paling bawah
      ```
-     JAVA_HOME=/usr/local/jdk-8u202/bin
+     JAVA_HOME=/usr/local/jdk-8u202/
      export JAVA_HOME
+     JRE_HOME=/usr/local/jre-8u202/
+     export JRE_HOME
+     ```
+
+   * Buka file /etc/bash.bashrc
+     ```
+     sudo vi /etc/bash.bashrc
+     ```
+   * kemudian tambahkan baris berikut di paling bawah
+     ```
+     JAVA_HOME=/usr/local/jdk-8u202/
+     export JAVA_HOME
+     JRE_HOME=/usr/local/jre-8u202/
+     export JRE_HOME
+     ```
+
+   * kemudian symbolic link di folder /usr/bin
+     ```
+     sudo ln -s /usr/local/jdk1.8.0_202/bin/java /usr/bin/java
+     ```
+   * jika gagal karena sudah ada symbolic link dengan nama java di folder /usr/bin maka hapus terlebih dulu
+     ```
+     sudo rm /usr/bin/java
+     ```
+   * coba buat lagi symbolic link lagi
+   * jika sudah berhasil silahkan restart pc
+   * lalu coba jalankan perintah berikut:
+     ```
+     java -version
      ```
