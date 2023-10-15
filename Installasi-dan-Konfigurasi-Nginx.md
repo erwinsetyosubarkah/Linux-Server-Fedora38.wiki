@@ -162,11 +162,11 @@ Paket server web Nginx dilengkapi dengan blok server default dengan nama default
   server {
     listen  80;
     
-    server_name example2.com www.example2.com;
+    server_name website1.com www.website1.com;
     
     location / {
-        root  /var/www/example2.com/html;
-        index  index.html index.htm;
+        root  /var/www/website1.com/html;
+        index  index.php index.html index.htm;
         try_files $uri $uri/ =404;
     }
 
@@ -223,6 +223,24 @@ Paket server web Nginx dilengkapi dengan blok server default dengan nama default
   root /var/www/website2.com/html;
   ```
   ![gambar 6](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/blob/main/Image/Install%20dan%20Konfigurasi%20Nginx/gambar%206.jpg)
+  ```
+  server {
+    listen  80;
+    
+    server_name website2.com www.website2.com;
+    
+    location / {
+        root  /var/www/website2.com/html;
+        index  index.php index.html index.htm;
+        try_files $uri $uri/ =404;
+    }
+
+    error_page  500 502 503 504  /50x.html;
+    location = /50x.html {
+        root  /usr/share/nginx/html;
+    }
+  }
+  ```
 
 ### Step 5 : Aktifkan File Blok Server
 <br>Untuk mengaktifkan file host virtual, buat tautan simbolis di direktori yang mengaktifkan situs dengan perintah:
