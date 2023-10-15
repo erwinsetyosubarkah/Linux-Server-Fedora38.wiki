@@ -1,7 +1,7 @@
 #Install Java JDK 
 
-## Step 1: Download JDK
-   * Download jdk dari website [oracle.com](https://www.oracle.com/). Dalam hal ini kita akan menginstall jdk 7 dan jdk 8 maka download paket source code [jdk-8u202-linux-x64.tar.gz](https://www.oracle.com/id/java/technologies/javase/javase8-archive-downloads.html) dan [jdk-7u80-linux-x64.tar.gz](https://www.oracle.com/id/java/technologies/javase/javase7-archive-downloads.html)
+## Step 1: Download JDK dan JRE
+   * Download jdk dari website [oracle.com](https://www.oracle.com/). Dalam hal ini kita akan menginstall jdk 7, jre 7, jdk 8 dan jre 8 maka download paket source code [jdk-8u202-linux-x64.tar.gz](https://www.oracle.com/id/java/technologies/javase/javase8-archive-downloads.html), [jre-8u202-linux-x64.tar.gz](https://www.oracle.com/id/java/technologies/javase/javase8-archive-downloads.html#license-lightbox), [jdk-7u80-linux-x64.tar.gz](https://www.oracle.com/id/java/technologies/javase/javase7-archive-downloads.html) dan [jre-7u80-linux-x64.tar.gz](https://www.oracle.com/id/java/technologies/javase/javase7-archive-downloads.html#license-lightbox)
 
 ## Step 2: Instalasi JDK 8
    * Buat folder untuk destinasi instalasi jdk8 dalam folder /usr/local/
@@ -32,7 +32,7 @@
      sudo make
      ```
 
-   * Jalankan perintah make
+   * Jalankan perintah make install
      ```
      sudo make install
      ```
