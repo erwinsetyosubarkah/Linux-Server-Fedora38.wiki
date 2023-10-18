@@ -6,6 +6,18 @@
     sudo dnf install @kde-desktop
     ``` 
 
-* Buat file iso tersebut menjadi usb bootable installer atau DVD bottable installer
+* Setelah instalasi selesai, Anda mungkin perlu mengatur sistem Fedora Linux Anda untuk melakukan booting ke target grafis secara default. Ini hanya diperlukan jika sebelumnya Anda belum menginstal GUI apa pun. Jalankan perintah di bawah ini:
+    ```
+    sudo systemctl set-default graphical.target
+    ``` 
 
-* Lakukan Booting Komputer melalui bootable yang telah dibuat
+* Jika Anda tidak menerima petunjuk tentang perubahan window manager Anda, Anda harus mengaktifkan window manager sddm secara manual untuk memulai secara otomatis. Sebelum melakukan itu, pastikan gdm window manager dinonaktifkan (dengan asumsi Anda saat ini telah menginstal GNOME).
+    ```
+    sudo systemctl disable gdm
+    sudo systemctl enable sddm
+    ``` 
+
+* Setelah itu, Anda dapat me-reboot sistem Fedora Linux Anda dan memuatnya ke lingkungan desktop KDE Plasma yang baru Anda instal.
+    ```
+    sudo reboot
+    ``` 
