@@ -137,7 +137,7 @@ Sebelum kita menyiapkan host virtual untuk dua domain, kita perlu membuat dua di
 
   Uji file dengan perintah berikut:
   ```
-  sudo nginx --t
+  sudo nginx -t
   ```
   Namun, jika menemukan masalah dalam sintaks, output menentukan di mana kesalahannya dan bagaimana cara kembali dan memperbaikinya.
 
