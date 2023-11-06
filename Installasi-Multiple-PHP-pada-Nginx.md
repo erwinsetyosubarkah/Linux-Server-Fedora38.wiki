@@ -184,7 +184,7 @@
     sudo cp /usr/local/php73/etc/php-fpm.conf.default /usr/local/php73/etc/php-fpm.conf
     ```
 
-  * Copy www.conf.default dari folder etc/php-fpm.d destinasi install ke folder etc/php-fpm.d destinasi install menjadi www.conf 
+  * Copy 'www.conf.default' dari folder etc/php-fpm.d destinasi install ke folder etc/php-fpm.d destinasi install menjadi 'www.conf' 
     ```
     sudo cp /usr/local/php73/etc/php-fpm.d/www.conf.default /usr/local/php73/etc/php-fpm.d/www.conf
     ```
