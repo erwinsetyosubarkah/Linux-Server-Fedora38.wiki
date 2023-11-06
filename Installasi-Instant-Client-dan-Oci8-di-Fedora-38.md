@@ -48,3 +48,32 @@
      ```
      exit
      ```
+
+   * Instal php-pear dan php-devel
+     ```
+     sudo dnf install php-devel php-pear
+     ```
+# Installasi Instant Client
+
+
+## Step 1: Download Oci8
+   * Download _**oci8-2.0.12.tgz**_ [disini](https://pecl.php.net/get/oci8-2.0.12.tgz).
+
+   * Extract oci8-2.0.12.tgz
+     ```
+     sudo tar -zxf oci8-2.0.12.tgz
+     ```
+
+   * Masuk ke folder hasil extract
+     ```
+     cd oci8-2.0.12
+     ```
+
+   * Lakukan phpize dengan perintah
+     ```
+     sudo /usr/local/php56/bin/phpize
+     ```
+   * Lakukan configure
+     ```
+     sudo /usr/local/php56/bin/phpize
+     ```
