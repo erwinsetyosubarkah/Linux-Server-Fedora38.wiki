@@ -31,8 +31,20 @@
      ```
      sudo mv instantclient_12_2 /usr/local/oracle/instantclient_12_2
      ```
-   * Definisikan lokasi installasi instantclient di dalam file oracle-instantclient.conf
-
+   * Pindah sebagai akun root
      ```
-     sudo echo /usr/local/oracle/instantclient_12_2 > /etc/ld.so.conf.d/oracle-instantclient.conf
+     sudo su
+     ```
+
+   * Definisikan lokasi installasi instantclient di dalam file oracle-instantclient.conf
+     ```
+     echo /usr/local/oracle/instantclient_12_2 > /etc/ld.so.conf.d/oracle-instantclient.conf
+     ```
+     ```
+     ldconfig
+     ```
+
+   * Keluar dari akun root
+     ```
+     exit
      ```
