@@ -323,7 +323,7 @@
     ```
     sudo getsebool -a | grep httpd
     ```
-    gambar 6
+    ![gambar 6](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/blob/main/Image/Installasi%20Multiple%20PHP%20pada%20Nginx/gambar%206.png)
 
   * Perhatikan gambar diatas, jika httpd_can_network_connect sudah belum on maka jalankan perintah berikut
     ```
