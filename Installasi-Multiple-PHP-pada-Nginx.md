@@ -70,10 +70,12 @@
     sudo cp /usr/local/php81/etc/php-fpm.conf.default /usr/local/php81/etc/php-fpm.conf
     ```
 
-  * Copy www.conf.default dari folder etc/php-fpm.d destinasi install ke folder etc/php-fpm.d destinasi install menjadi www.conf 
+  * Copy [www.conf.default](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/blob/main/www.conf) dari folder etc/php-fpm.d destinasi install ke folder etc/php-fpm.d destinasi install menjadi [www.conf](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/blob/main/www.conf) 
     ```
     sudo cp /usr/local/php81/etc/php-fpm.d/www.conf.default /usr/local/php81/etc/php-fpm.d/www.conf
     ```
+
+  * Jika di folder /usr/local/php81/etc/php-fpm.d/ tidak ada [www.conf.default](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/blob/main/www.conf) maka silahkan download [disini](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/blob/main/www.conf) dan letakan di folder /usr/local/php81/etc/php-fpm.d/ dengan nama [www.conf](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/blob/main/www.conf)
    
   * Buat folder php-fpm
     ```
