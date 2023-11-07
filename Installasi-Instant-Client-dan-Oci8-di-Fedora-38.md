@@ -107,3 +107,30 @@
      ![gambar 1](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/blob/main/Image/Installasi%20Instant%20Client%20dan%20Oci8%20di%20Fedora%2038/gambar1.png)
 
    * Perhatikan bagian yang ditandai merah merupakan folder hasil installasi oci8 (sesuaikan dengan output masing-masing)
+   
+   * Buka file php.ini (cara install php klik [disini](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/wiki/Installasi-Multiple-PHP-pada-Nginx)) dalam hal ini saya menggunakan php versi 5.6 dengan lokasi file php.ini berada pada /usr/local/php56/lib/php.ini
+     ```
+     sudo vi https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/wiki/Installasi-Multiple-PHP-pada-Nginx
+     ``` 
+
+    * cari bagian extension_dir kemudian rubah isinya lokasi folder dimana lokasi output hasil make install oci8 pada gambar diatas yang ditandai merah sesuaikan dengan output masing-masing. Atau jika belum ada extension_dir maka tambahkan. Perhatikan juga jangan sampai diawali tanda ; di sebelum extension_dir
+      ```
+      extension_dir = "/usr/local/php56/lib/php/extensions/no-debug-non-zts-20131226/"
+      ```
+   
+    * cari bagian extension=oci8.so hilangkan tanda ; jika diawali tanda ; atau jika belum ada tambahkan manual baris berikut
+      ```
+      extension=oci8.so
+      ```
+
+    * Kemudian simpan
+    
+    * kemudian restart nginx
+      ```
+      sudo service nginx restart
+      ```
+
+    * kemudian restart php dalam hal ini saya menggunakan php56 (sesuaikan dengan versi php masing-masing)
+      ```
+      sudo service php56-fpm restart
+      ```
