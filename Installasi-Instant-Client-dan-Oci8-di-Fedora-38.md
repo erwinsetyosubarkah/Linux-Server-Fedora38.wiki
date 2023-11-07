@@ -31,6 +31,11 @@
      ```
      sudo mv instantclient_12_2 /usr/local/oracle/instantclient_12_2
      ```
+   * install libaio
+     ```
+     sudo yum install libaio
+     ```
+
    * Pindah sebagai akun root
      ```
      sudo su
