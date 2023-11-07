@@ -31,6 +31,12 @@
      ```
      sudo mv instantclient_12_2 /usr/local/oracle/instantclient_12_2
      ```
+
+   * Buat symlink libclntsh.so dari libclntsh.so.12.1
+     ```
+     sudo ln -s /usr/local/oracle/instantclient_12_2/libclntsh.so.12.1 /usr/local/oracle/instantclient_12_2/libclntsh.so
+     ```
+
    * install libaio
      ```
      sudo yum install libaio
