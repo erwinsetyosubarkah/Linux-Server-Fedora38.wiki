@@ -12,10 +12,49 @@
      ```
      xrandr --newmode "1280x1024"  109.00  1280 1368 1496 1712  1024 1027 1034 1063 -hsync +vsync
      ```
+   
+   * cek port display yang aktif untuk menerapkan mode display yang kita buat
+     ```
+     xrandr
+     ```
 
-   * Lanjutkan dengan menambahkan mode baru yang telah kita buat dengan nama "1280x1024" 
+   * maka akan tampil output seperti berikut
+     [gambar 2](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/blob/main/Image/Custom%20Resolution%20Screen%20pada%20Fedora%2038/gambar2.png)
+
+   * Perhatikan gambar output diatas dalam kasus di display port yang ditandai merah adalah display port yang aktif dengan keterangan connected yaitu VGA-1 (sesuaikan dengan display port yang aktif sesuai pc masing-masing)
+
+   * Lanjutkan dengan menambahkan mode baru yang telah kita buat dengan nama "1280x1024" ke display port yang aktif yaitu VGA-1
      ```
      xrandr --addmode VGA-1 1280x1024
      ```
 
-   * 
+   * Terakhir terapkan mode baru tersebut ke display
+     ```
+     xrandr --output VGA-1 --mode "1280x1024"
+     ```
+
+   * Jika berhasil maka dispay akan di set ke resolusi yang telah kita buat dalam contoh kasus ini adalah 1280x1024. 
+   * Hal yang perlu diperhatikan adalah dengan cara setting ini display akan di set ke custom resolusi tersebut sampai komputer dimatikan atau direset. Ketika komputer dimatikan atau reset maka setting display akan kembali ke setting default awal.
+   * Untuk menset ke konfigurasi display custom tersebut lagi maka kita harus ulangi langkah dari awal.
+   * Atau bisa dengan membuat file bash script atau executable untuk mempersingkat proses tersebut. Caranya adalah sebagai berikut
+   * Pertama buatlah sebuah file executable dalam hal ini saya akan membuat di folder /home dengan nama file contohnya custom-res.sh
+     ```
+     sudo vi /home/custom-res.sh
+     ```
+  
+   * Kemudian tulis code yang kita jalankan sebelumnya untuk membuat custom resolution display. Contohnya sebagai berikut sesuaikan dengan resolusi yang diinginkan
+     ```
+     xrandr --newmode "1280x1024"  109.00  1280 1368 1496 1712  1024 1027 1034 1063 -hsync +vsync
+     xrandr --addmode VGA-1 1280x1024
+     xrandr --output VGA-1 --mode "1280x1024"
+     ```
+
+   * Kemudian simpan dan set file custom-res.sh menjadi executable dengan cara
+     ```
+     sudo chmod +x /home/custom-res.sh
+     ```
+   * Jalankan file custom-res.sh setiap kali akan menggunakan resolusi tersebut dengan cara
+     ```
+     /home/custom-res.sh
+     ```
+     
