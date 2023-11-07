@@ -134,3 +134,6 @@
       ```
       sudo service php56-fpm restart
       ```
+
+    * kemudian cek dengan phpinfo jika oci8 berhasil diinstall maka di phpinfo akan terdapat bagian oci8 seperti gambar dibawah ini
+      gambar 2
