@@ -113,27 +113,27 @@
      sudo vi https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/wiki/Installasi-Multiple-PHP-pada-Nginx
      ``` 
 
-    * Cari bagian extension_dir kemudian rubah isinya lokasi folder dimana lokasi output hasil make install oci8 pada gambar diatas yang ditandai merah sesuaikan dengan output masing-masing. Atau jika belum ada extension_dir maka tambahkan. Perhatikan juga jangan sampai diawali tanda ; di sebelum extension_dir
-      ```
-      extension_dir = "/usr/local/php56/lib/php/extensions/no-debug-non-zts-20131226/"
-      ```
+   * Cari bagian extension_dir kemudian rubah isinya lokasi folder dimana lokasi output hasil make install oci8 pada gambar diatas yang ditandai merah sesuaikan dengan output masing-masing. Atau jika belum ada extension_dir maka tambahkan. Perhatikan juga jangan sampai diawali tanda ; di sebelum extension_dir
+     ```
+     extension_dir = "/usr/local/php56/lib/php/extensions/no-debug-non-zts-20131226/"
+     ```
    
-    * Cari bagian extension=oci8.so hilangkan tanda ; jika diawali tanda ; atau jika belum ada tambahkan manual baris berikut
-      ```
-      extension=oci8.so
-      ```
+   * Cari bagian extension=oci8.so hilangkan tanda ; jika diawali tanda ; atau jika belum ada tambahkan manual baris berikut
+     ```
+     extension=oci8.so
+     ```
 
-    * Kemudian simpan
+   * Kemudian simpan
     
-    * Kemudian restart nginx
-      ```
-      sudo service nginx restart
-      ```
+   * Kemudian restart nginx
+     ```
+     sudo service nginx restart
+     ```
 
-    * Kemudian restart php dalam hal ini saya menggunakan php56 (sesuaikan dengan versi php masing-masing)
-      ```
-      sudo service php56-fpm restart
-      ```
+   * Kemudian restart php dalam hal ini saya menggunakan php56 (sesuaikan dengan versi php masing-masing)
+     ```
+     sudo service php56-fpm restart
+     ```
 
-    * Kemudian cek dengan phpinfo jika oci8 berhasil diinstall maka di phpinfo akan terdapat bagian oci8 seperti gambar dibawah ini
-      ![gambar 2](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/blob/main/Image/Installasi%20Instant%20Client%20dan%20Oci8%20di%20Fedora%2038/gambar2.png)
+   * Kemudian cek dengan phpinfo jika oci8 berhasil diinstall maka di phpinfo akan terdapat bagian oci8 seperti gambar dibawah ini
+     ![gambar 2](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/blob/main/Image/Installasi%20Instant%20Client%20dan%20Oci8%20di%20Fedora%2038/gambar2.png)
