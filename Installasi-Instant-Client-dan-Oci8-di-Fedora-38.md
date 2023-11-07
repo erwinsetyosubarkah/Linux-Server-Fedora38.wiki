@@ -115,7 +115,7 @@
 
     * cari bagian extension_dir kemudian rubah isinya lokasi folder dimana lokasi output hasil make install oci8 pada gambar diatas yang ditandai merah sesuaikan dengan output masing-masing. Atau jika belum ada extension_dir maka tambahkan. Perhatikan juga jangan sampai diawali tanda ; di sebelum extension_dir
       ```
-      extension_dir = "/usr/local/php56/lib/php/extensions/no-debug-non-zts-20131226/"
+      extension_dir = \"/usr/local/php56/lib/php/extensions/no-debug-non-zts-20131226/\"
       ```
    
     * cari bagian extension=oci8.so hilangkan tanda ; jika diawali tanda ; atau jika belum ada tambahkan manual baris berikut
