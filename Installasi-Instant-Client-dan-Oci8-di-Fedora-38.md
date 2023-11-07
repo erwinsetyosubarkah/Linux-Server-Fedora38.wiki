@@ -103,3 +103,7 @@
      ```
      sudo make install
      ```
+   * Maka akan menghasilkan output seperti berikut
+     ![gambar 1](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/blob/main/Image/Installasi%20Instant%20Client%20dan%20Oci8%20di%20Fedora%2038/gambar1.png)
+
+   * Perhatikan bagian yang ditandai merah merupakan folder hasil installasi oci8 (sesuaikan dengan output masing-masing)
