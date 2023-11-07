@@ -85,5 +85,5 @@
      ```
    * Lakukan configure
      ```
-     sudo /usr/local/php56/bin/phpize
+     sudo ./configure --prefix=/usr/local/php56/lib/php/extensions/ --with-oci8=instantclient,/usr/local/oracle/instantclient_12_2 --with-php-config=/usr/local/php56/bin/php-config
      ```
