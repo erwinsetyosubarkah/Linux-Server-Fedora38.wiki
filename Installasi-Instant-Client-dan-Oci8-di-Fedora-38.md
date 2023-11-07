@@ -136,4 +136,4 @@
       ```
 
     * kemudian cek dengan phpinfo jika oci8 berhasil diinstall maka di phpinfo akan terdapat bagian oci8 seperti gambar dibawah ini
-      gambar 2
+      ![gambar 2](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/blob/main/Image/Installasi%20Instant%20Client%20dan%20Oci8%20di%20Fedora%2038/gambar2.png)
