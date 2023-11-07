@@ -1,4 +1,4 @@
-#Custom Resolution Screen pada Fedora 38
+# Custom Resolution Screen pada Fedora 38
 
 ## Step 1: Mendapatkan detail resolusi
    * Gunakan perintah berikut untuk mendapatkan detail resolusi yang diinginkan **_cvt <width> <height> <refresh_rate>_**. Misalnya kita akan gunakan resolusi 1280x1024 dengan refresh rate 60 hz maka ketikan perintah berikut :
