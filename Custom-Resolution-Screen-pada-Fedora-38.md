@@ -19,7 +19,7 @@
      ```
 
    * maka akan tampil output seperti berikut
-     [gambar 2](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/blob/main/Image/Custom%20Resolution%20Screen%20pada%20Fedora%2038/gambar2.png)
+     ![gambar 2](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/blob/main/Image/Custom%20Resolution%20Screen%20pada%20Fedora%2038/gambar2.png)
 
    * Perhatikan gambar output diatas dalam kasus di display port yang ditandai merah adalah display port yang aktif dengan keterangan connected yaitu VGA-1 (sesuaikan dengan display port yang aktif sesuai pc masing-masing)
 
