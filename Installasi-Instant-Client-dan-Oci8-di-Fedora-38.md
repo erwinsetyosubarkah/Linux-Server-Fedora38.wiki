@@ -93,3 +93,13 @@
      ```
      sudo ./configure --prefix=/usr/local/php56/lib/php/extensions/ --with-oci8=instantclient,/usr/local/oracle/instantclient_12_2 --with-php-config=/usr/local/php56/bin/php-config
      ```
+
+   * Lakukan make
+     ```
+     sudo make
+     ```
+
+   * Lakukan make install
+     ```
+     sudo make install
+     ```
