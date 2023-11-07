@@ -54,6 +54,11 @@
      exit
      ```
 
+   * Buat evironment variable
+     ```
+     export LD_LIBRARY_PATH=/usr/local/oracle/instantclient_12_2:$LD_LIBRARY_PATH
+     ```
+
    * Instal php-pear dan php-devel
      ```
      sudo dnf install php-devel php-pear
