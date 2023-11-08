@@ -51,12 +51,12 @@
 
 * Selanjutnya, ubah kepemilikan file sehingga nginx dapat menambah, menghapus, atau memodifikasi file di direktori.
   ```
-  sudo chown -R apache:apache /var/www/website1.com/html
+  sudo chown -R nginx:nginx /var/www/website1.com/html
   ```
 
 * Ulangi proses untuk direktori web kedua (pastikan untuk mengubah nama domain) dengan mengetik
   ```
-  sudo chown -R apache:apache /var/www/website2.com/html
+  sudo chown -R nginx:nginx /var/www/website2.com/html
   ```
 
 * Terakhir, berikan izin membaca untuk semua file di dalam direktori **_/var/www_** menggunakan perintah chmod:
