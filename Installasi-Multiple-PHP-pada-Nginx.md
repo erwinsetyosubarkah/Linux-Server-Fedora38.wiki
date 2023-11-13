@@ -76,6 +76,15 @@
     ```
 
   * Download file [www.conf](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/blob/main/www.conf) dan letakan di folder /usr/local/php81/etc/php-fpm.d/ dengan nama [www.conf](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/blob/main/www.conf) kemudian letakan di dalam folder /usr/local/php81/etc/php-fpm.d/
+
+  * Setting access port untuk php 81 misalkan port 9081
+    silahkan buka file www.conf
+    ```
+    sudo vi /usr/local/php81/etc/php-fpm.d/www.conf
+    ```
+
+  * Kemudian rubah baris berikut ini
+    ![gambar 1](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/blob/main/Image/Installasi%20Multiple%20PHP%20pada%20Nginx/gambar%201.png)
    
   * Buat folder php-fpm
     ```
@@ -123,15 +132,6 @@
     ```
     sudo rm -r php-8.1.24
     ```
-
-  * Setting access port untuk php 81 misalkan port 9081
-    silahkan buka file www.conf
-    ```
-    sudo vi /usr/local/php81/etc/php-fpm.d/www.conf
-    ```
-
-  * Kemudian rubah baris berikut ini
-    ![gambar 1](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/blob/main/Image/Installasi%20Multiple%20PHP%20pada%20Nginx/gambar%201.png)
 
 ## Step 3: Download dan install php 7.3
    * Download PHP 7.3 di php.net
@@ -193,6 +193,15 @@
 
   * Download file [www.conf](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/blob/main/www.conf) dan letakan di folder /usr/local/php73/etc/php-fpm.d/ dengan nama [www.conf](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/blob/main/www.conf) kemudian letakan di dalam folder /usr/local/php73/etc/php-fpm.d/
 
+  * Setting access port untuk php 73 misalkan port 9073
+    silahkan buka file www.conf
+    ```
+    sudo vi /usr/local/php73/etc/php-fpm.d/www.conf
+    ```
+
+  * Kemudian rubah baris berikut ini
+    ![gambar 2](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/blob/main/Image/Installasi%20Multiple%20PHP%20pada%20Nginx/gambar%202.png)
+
   * Buat folder php-fpm
     ```
     sudo mkdir /usr/local/php73/var/run/php-fpm
@@ -238,15 +247,6 @@
     ```
     sudo rm -r php-7.3.27
     ```
-  * Setting access port untuk php 73 misalkan port 9073
-    silahkan buka file www.conf
-    ```
-    sudo vi /usr/local/php73/etc/php-fpm.d/www.conf
-    ```
-
-  * Kemudian rubah baris berikut ini
-    ![gambar 2](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/blob/main/Image/Installasi%20Multiple%20PHP%20pada%20Nginx/gambar%202.png)
-
 
 ## Step 4: Konfigurasi vhost pada web server nginx dan membuat symlink
 
