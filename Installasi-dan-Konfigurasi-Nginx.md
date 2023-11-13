@@ -69,7 +69,7 @@
 <br>Langkah selanjutnya adalah membuat konten yang ingin Anda tampilkan di situs web yang dihosting di blok server Nginx. Cara termudah untuk mengilustrasikan prosesnya adalah dengan membuat halaman index.html untuk dua domain yang disebutkan sebelumnya.
 * Gunakan editor teks Linux pilihan Anda untuk membuat dan membuka file index.html untuk situs web pertama. Dalam contoh ini, kami menggunakan Vi (tetapi Nano atau lainnya juga berfungsi dengan baik):
   ```
-  vi /var/www/website1.com/html/index.html
+  sudo vi /var/www/website1.com/html/index.html
   ```
 
 * Setelah halaman Vi kosong terbuka, tekan i (untuk menyisipkan) dan tambahkan konten berikut:
@@ -87,7 +87,7 @@
 
 * Ulangi langkah-langkah untuk domain kedua. Tapi, ingatlah untuk mengubah nama file menjadi _**website2**_:
   ```
-  vi /var/www/website2.com/html/index.html
+  sudo vi /var/www/website2.com/html/index.html
   ```
 
 * Selain itu, tambahkan konten yang serupa dengan langkah sebelumnya, tetapi ubah spesifikasinya agar sesuai dengan domain kedua:
