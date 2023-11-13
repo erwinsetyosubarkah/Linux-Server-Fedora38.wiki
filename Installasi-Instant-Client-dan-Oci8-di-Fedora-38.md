@@ -49,7 +49,8 @@
 
    * Definisikan lokasi installasi instantclient di dalam file oracle-instantclient.conf
      ```
-     echo /usr/local/oracle/instantclient_12_2 > /etc/ld.so.conf.d/oracle-instantclient.conf
+     sudo sh -c "echo /usr/local/oracle/instantclient_12_2 > \
+      /etc/ld.so.conf.d/oracle-instantclient.conf"
      ```
      ```
      ldconfig
