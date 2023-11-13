@@ -152,19 +152,25 @@ Sebelum kita menyiapkan host virtual untuk dua domain, kita perlu membuat dua di
 * Kemudian isi dengan kode berikut :
   ```
   server {
-    listen  80;
-    
+    listen  80;    
     server_name website1.com www.website1.com;
+    root  /var/www/website1.com/html;
+    index  index.php index.html index.htm;
     
-    location / {
-        root  /var/www/website1.com/html;
-        index  index.php index.html index.htm;
-        try_files $uri $uri/ =404;
+    location / {                
+        try_files $uri $uri/ /index.php$is_args$args;
+	autoindex on;
     }
 
     error_page  500 502 503 504  /50x.html;
     location = /50x.html {
         root  /usr/share/nginx/html;
+    }
+
+    location = /favicon.ico { access_log off; log_not_found off; }
+    location = /robots.txt  { access_log off; log_not_found off; }
+    location ~ /\.ht {
+        deny all;
     }
   }
   ```
@@ -179,19 +185,25 @@ Sebelum kita menyiapkan host virtual untuk dua domain, kita perlu membuat dua di
   * isi dengan kode berikut:
   ```
   server {
-    listen  80;
-    
+    listen  80;    
     server_name website2.com www.website2.com;
+    root  /var/www/website2.com/html;
+    index  index.php index.html index.htm;
     
-    location / {
-        root  /var/www/website2.com/html;
-        index  index.php index.html index.htm;
-        try_files $uri $uri/ =404;
+    location / {                
+        try_files $uri $uri/ /index.php$is_args$args;
+	autoindex on;
     }
 
     error_page  500 502 503 504  /50x.html;
     location = /50x.html {
         root  /usr/share/nginx/html;
+    }
+
+    location = /favicon.ico { access_log off; log_not_found off; }
+    location = /robots.txt  { access_log off; log_not_found off; }
+    location ~ /\.ht {
+        deny all;
     }
   }
   ```
