@@ -53,7 +53,7 @@
       /etc/ld.so.conf.d/oracle-instantclient.conf"
      ```
      ```
-     ldconfig
+     sudo ldconfig
      ```
 
    * Keluar dari akun root
