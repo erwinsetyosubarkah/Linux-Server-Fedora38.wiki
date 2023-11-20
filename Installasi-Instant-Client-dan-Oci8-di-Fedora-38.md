@@ -111,7 +111,7 @@
    
    * Buka file php.ini (cara install php klik [disini](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/wiki/Installasi-Multiple-PHP-pada-Nginx)) dalam hal ini saya menggunakan php versi 5.6 dengan lokasi file php.ini berada pada /usr/local/php56/lib/php.ini
      ```
-     sudo vi https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/wiki/Installasi-Multiple-PHP-pada-Nginx
+     sudo vi /usr/local/php56/lib/php.ini
      ``` 
 
    * Cari bagian extension_dir kemudian rubah isinya lokasi folder dimana lokasi output hasil make install oci8 pada gambar diatas yang ditandai merah sesuaikan dengan output masing-masing. Atau jika belum ada extension_dir maka tambahkan. Perhatikan juga jangan sampai diawali tanda ; di sebelum extension_dir
