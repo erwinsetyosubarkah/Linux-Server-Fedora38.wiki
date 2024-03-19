@@ -37,6 +37,11 @@
      sudo ln -s /usr/local/oracle/instantclient_12_2/libclntsh.so.12.1 /usr/local/oracle/instantclient_12_2/libclntsh.so
      ```
 
+   * Buat symlink libocci.so dari libocci.so.12.1
+     ```
+     sudo ln -s /usr/local/oracle/instantclient_12_2/libocci.so.12.1 /usr/local/oracle/instantclient_12_2/libocci.so
+     ```
+
    * install libaio
      ```
      sudo yum install libaio
