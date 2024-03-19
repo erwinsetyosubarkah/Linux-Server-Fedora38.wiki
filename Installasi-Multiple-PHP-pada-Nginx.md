@@ -46,7 +46,8 @@
    * Lakukan konfigurasi dengan perintah ./configure --prefix=/usr/local/php81
      --prefix digunakan untuk mendefinisikan lokasi destinasi php81 akan diinstall
      ```
-     sudo ./configure --prefix=/usr/local/php81 --enable-fpm
+     sudo ./configure --with-oci8=instantclient,/usr/local/oracle/instantclient_12_2 --prefix=/usr/local/php81 --enable-fpm --enable-opcache=no
+
      ```
      ```
      sudo make
@@ -162,7 +163,8 @@
    * Lakukan konfigurasi dengan perintah ./configure --prefix=/usr/local/php73
      --prefix digunakan untuk mendefinisikan lokasi destinasi php73 akan diinstall
      ```
-     sudo ./configure --prefix=/usr/local/php73 --enable-fpm
+     sudo ./configure --with-oci8=instantclient,/usr/local/oracle/instantclient_12_2 --prefix=/usr/local/php73 --enable-fpm --enable-opcache=no
+
      ```
      ```
      sudo make
