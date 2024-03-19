@@ -66,7 +66,7 @@
      exit
      ```
 
-   * Buat evironment variable
+   * (Optional) Buat evironment variable  pada ~/.bash_profile
      ```
      export LD_LIBRARY_PATH=/usr/local/oracle/instantclient_12_2:$LD_LIBRARY_PATH
      ```
