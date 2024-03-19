@@ -9,7 +9,7 @@
 ## Step 2: Install tools yang diperlukan untuk kompilasi dan instalasi paket tar.gz
    * Jalankan perintah berikut untuk menginstal paket yang diperlukan:
      ```
-     sudo dnf install autoconf libtool re2c bison libxml2-devel bzip2-devel libcurl-devel libpng-devel libicu-devel gcc-c++ libmcrypt-devel libwebp-devel libjpeg-devel openssl-devel -y
+     sudo dnf install autoconf libtool re2c bison libxml2-devel bzip2-devel libcurl-devel libpng-devel libicu-devel gcc-c++ libmcrypt-devel libwebp-devel libjpeg-devel openssl-devel libnsl -y
      ```
 
    * Install terlebih dahulu paket sqlite-devel karena untuk melakukan konfigurasi php membutuhkan sqlite3
