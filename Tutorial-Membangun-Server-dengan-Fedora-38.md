@@ -8,3 +8,4 @@
    * [Installasi dan Konfigurasi Nginx](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/wiki/Installasi-dan-Konfigurasi-Nginx)
    * [Installasi Multiple PHP pada Nginx](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/wiki/Installasi-Multiple-PHP-pada-Nginx)
    * [Installasi Instant Client dan Oci8 di Fedora 38](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/wiki/Installasi-Instant-Client-dan-Oci8-di-Fedora-38)
+   * [Installasi PHP Extension PDO dan PDO_OCI](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/wiki/Installasi-PHP-Extension-PDO-dan-PDO_OCI)
