@@ -50,6 +50,18 @@
      ```
      extension=pdo.so
      ```
+   * Kemudian simpan
+    
+   * Kemudian restart nginx
+     ```
+     sudo service nginx restart
+     ```
+
+   * Kemudian restart php dalam hal ini saya menggunakan php81 (sesuaikan dengan versi php masing-masing)
+     ```
+     sudo service php81-fpm restart
+     ```
+
 
 ## Step 2: Installasi PDO_OCI
 
@@ -100,4 +112,16 @@
    * Cari bagian extension=pdo_oci.so hilangkan tanda ; jika diawali tanda ; atau jika belum ada tambahkan manual baris berikut
      ```
      extension=pdo_oci.so
+     ```
+
+   * Kemudian simpan
+    
+   * Kemudian restart nginx
+     ```
+     sudo service nginx restart
+     ```
+
+   * Kemudian restart php dalam hal ini saya menggunakan php81 (sesuaikan dengan versi php masing-masing)
+     ```
+     sudo service php81-fpm restart
      ```
