@@ -36,6 +36,11 @@
      sudo make install
      ```
 
+ * Maka akan menghasilkan output seperti berikut
+     ![gambar 1](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/blob/main/Image/Installasi%20PHP%20Extension%20PDO%20dan%20PDO_OCI/gambar1.png)
+
+   * Perhatikan bagian yang ditandai merah merupakan folder hasil installasi PDO (sesuaikan dengan output masing-masing)
+
    * Buka file php.ini (cara install php klik [disini](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/wiki/Installasi-Multiple-PHP-pada-Nginx)) dalam hal ini saya menggunakan php versi 8.1 dengan lokasi file php.ini berada pada /usr/local/php81/lib/php.ini
      ```
      sudo vi /usr/local/php81/lib/php.ini
@@ -98,6 +103,11 @@
      ```
      sudo make install
      ```
+
+ * Maka akan menghasilkan output seperti berikut
+     ![gambar 2](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/blob/main/Image/Installasi%20PHP%20Extension%20PDO%20dan%20PDO_OCI/gambar2.png)
+
+   * Perhatikan bagian yang ditandai merah merupakan folder hasil installasi PDO_OCI (sesuaikan dengan output masing-masing)
 
    * Buka file php.ini (cara install php klik [disini](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/wiki/Installasi-Multiple-PHP-pada-Nginx)) dalam hal ini saya menggunakan php versi 8.1 dengan lokasi file php.ini berada pada /usr/local/php81/lib/php.ini
      ```
