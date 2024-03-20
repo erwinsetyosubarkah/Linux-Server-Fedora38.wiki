@@ -21,4 +21,4 @@
      sudo ln -s /usr/local/bin/vscode.sh /usr/local/bin/vscode
      ```
 
-   * Untuk menjalankan silahkan tuliskan perintah _vscode_ pada direktori yang akan dibuka    
+   * Untuk menjalankan silahkan tuliskan perintah _**vscode**_ pada direktori yang akan dibuka    
