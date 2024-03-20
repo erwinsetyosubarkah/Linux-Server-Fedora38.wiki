@@ -1,0 +1,22 @@
+## Proxy Setting
+ 	
+   * Buat file vscode.sh pada direktori /usr/local/bin/.
+     ```
+     sudo vi /usr/local/bin/vscode.sh
+     ```
+
+   * Tuliskan baris berikut
+     ```
+     sudo code . --no-sandbox --user-data-dir='.'
+     ```
+   * Kemudian simpan
+
+   * Selanjutnya ubah file vscode.sh menjadi executable
+     ```
+     sudo chmode +x /usr/local/bin/vscode.sh
+     ```
+
+   * Kemudian buat symboliclink dari vscode.sh dengan nama vscode
+     ```
+     sudo ln -s /usr/local/bin/vscode.sh /usr/local/bin/vscode
+     ```
