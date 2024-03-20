@@ -79,25 +79,24 @@
 
 
 ## Step 1: Download Oci8
-   * Download _**oci8-2.0.12.tgz**_ [disini](https://pecl.php.net/get/oci8-2.0.12.tgz).
 
-   * Extract oci8-2.0.12.tgz
+   * Masuk ke folder hasil extract PHP (contohnya php-8.1.24)
      ```
-     sudo tar -zxf oci8-2.0.12.tgz
+     cd php-8.1.24
      ```
 
-   * Masuk ke folder hasil extract
+   * Masuk ke folder ext/oci8
      ```
-     cd oci8-2.0.12
+     cd ext/oci8
      ```
 
    * Lakukan phpize dengan perintah
      ```
-     sudo /usr/local/php56/bin/phpize
+     sudo /usr/local/php81/bin/phpize
      ```
    * Lakukan configure
      ```
-     sudo ./configure --with-oci8=instantclient,/usr/local/oracle/instantclient_12_2,12.2 --with-php-config=/usr/local/php56/bin/php-config
+     sudo ./configure --with-oci8=instantclient,/usr/local/oracle/instantclient_12_2,12.2 --with-php-config=/usr/local/php81/bin/php-config
      ```
 
    * Lakukan make
@@ -114,14 +113,14 @@
 
    * Perhatikan bagian yang ditandai merah merupakan folder hasil installasi oci8 (sesuaikan dengan output masing-masing)
    
-   * Buka file php.ini (cara install php klik [disini](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/wiki/Installasi-Multiple-PHP-pada-Nginx)) dalam hal ini saya menggunakan php versi 5.6 dengan lokasi file php.ini berada pada /usr/local/php56/lib/php.ini
+   * Buka file php.ini (cara install php klik [disini](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/wiki/Installasi-Multiple-PHP-pada-Nginx)) dalam hal ini saya menggunakan php versi 8.1 dengan lokasi file php.ini berada pada /usr/local/php81/lib/php.ini
      ```
-     sudo vi /usr/local/php56/lib/php.ini
+     sudo vi /usr/local/php81/lib/php.ini
      ``` 
 
    * Cari bagian extension_dir kemudian rubah isinya lokasi folder dimana lokasi output hasil make install oci8 pada gambar diatas yang ditandai merah sesuaikan dengan output masing-masing. Atau jika belum ada extension_dir maka tambahkan. Perhatikan juga jangan sampai diawali tanda ; di sebelum extension_dir
      ```
-     extension_dir = "/usr/local/php56/lib/php/extensions/no-debug-non-zts-20131226/"
+     extension_dir = "/usr/local/php81/lib/php/extensions/no-debug-non-zts-20210902/"
      ```
    
    * Cari bagian extension=oci8.so hilangkan tanda ; jika diawali tanda ; atau jika belum ada tambahkan manual baris berikut
@@ -138,7 +137,7 @@
 
    * Kemudian restart php dalam hal ini saya menggunakan php56 (sesuaikan dengan versi php masing-masing)
      ```
-     sudo service php56-fpm restart
+     sudo service php81-fpm restart
      ```
 
    * Kemudian cek dengan phpinfo jika oci8 berhasil diinstall maka di phpinfo akan terdapat bagian oci8 seperti gambar dibawah ini
