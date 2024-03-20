@@ -135,7 +135,7 @@
      sudo service nginx restart
      ```
 
-   * Kemudian restart php dalam hal ini saya menggunakan php56 (sesuaikan dengan versi php masing-masing)
+   * Kemudian restart php dalam hal ini saya menggunakan php81 (sesuaikan dengan versi php masing-masing)
      ```
      sudo service php81-fpm restart
      ```
