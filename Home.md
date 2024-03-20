@@ -5,6 +5,7 @@
    * [Install Java JDK](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/wiki/Install-Java-JDK)
    * [Custom Resolution Screen pada Fedora 38](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/wiki/Custom-Resolution-Screen-pada-Fedora-38#custom-resolution-screen-pada-fedora-38)
    * [Konfigurasi DNF proxy pada Fedora 38](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/wiki/Konfigurasi-DNF-proxy-pada-Fedora-38)
+   * [Setting Proxy Client pada Fedora 38](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/wiki/Setting-Proxy-Client-pada-Fedora-38)
 3. Membangun Web Server
    * [Installasi dan Konfigurasi Nginx](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/wiki/Installasi-dan-Konfigurasi-Nginx)
    * [Installasi Multiple PHP pada Nginx](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/wiki/Installasi-Multiple-PHP-pada-Nginx)
