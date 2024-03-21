@@ -35,7 +35,7 @@
      ```
 
  * Maka akan menghasilkan output seperti berikut
-     ![gambar 1](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/blob/main/Image/Installasi%20PHP%20Extension%20CURL%2C%20FILEINFO%2C%20GD/gambar1.png)
+     ![gambar 1](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/blob/main/Image/Installasi%20PHP%20Extension%20INTL%2C%20MBSTRING%2C%20EXIF/gambar1.png)
 
    * Perhatikan bagian yang ditandai merah merupakan folder hasil installasi INTL (sesuaikan dengan output masing-masing)
 
@@ -107,7 +107,7 @@
      ```
 
  * Maka akan menghasilkan output seperti berikut
-     ![gambar 2](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/blob/main/Image/Installasi%20PHP%20Extension%20CURL%2C%20FILEINFO%2C%20GD/gambar2.png)
+     ![gambar 2](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/blob/main/Image/Installasi%20PHP%20Extension%20INTL%2C%20MBSTRING%2C%20EXIF/gambar2.png)
 
    * Perhatikan bagian yang ditandai merah merupakan folder hasil installasi MBSTRING (sesuaikan dengan output masing-masing)
 
@@ -174,7 +174,7 @@
      ```
 
  * Maka akan menghasilkan output seperti berikut
-     ![gambar 3](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/blob/main/Image/Installasi%20PHP%20Extension%20CURL%2C%20FILEINFO%2C%20GD/gambar3.png)
+     ![gambar 3](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/blob/main/Image/Installasi%20PHP%20Extension%20INTL%2C%20MBSTRING%2C%20EXIF/gambar3.png)
 
    * Perhatikan bagian yang ditandai merah merupakan folder hasil installasi EXIF (sesuaikan dengan output masing-masing)
 
