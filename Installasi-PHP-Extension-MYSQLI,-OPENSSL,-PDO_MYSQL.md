@@ -79,6 +79,12 @@
      cd ext/openssl
      ```
 
+   * Buat file config.m4 dari file config0.m4 (jika file config.m4 tidak ada)
+
+     ```
+     sudo cp config0.m4 config.m4
+     ```
+
    * Lakukan phpize dengan perintah
 
      ```
