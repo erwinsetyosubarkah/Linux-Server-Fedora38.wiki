@@ -66,6 +66,11 @@
      ```
 
 ## Step 2: Installasi MBSTRING
+   * Install oniguruma-devel terlebih dahulu karena extension mbstring membutuhkan dependency tersebut
+
+     ```
+     sudo dnf install oniguruma-devel
+     ```
 
    * Masuk ke folder hasil extract PHP (contohnya php-8.1.24)
 
