@@ -207,6 +207,12 @@
 
 ## Step 4: Installasi XSL
 
+   * Install libxslt dan libxslt-devel terlebih dahulu karena extension mbstring membutuhkan dependency tersebut
+
+     ```
+     sudo dnf install libxslt libxslt-devel
+     ```
+
    * Masuk ke folder hasil extract PHP (contohnya php-8.1.24)
 
      ```
