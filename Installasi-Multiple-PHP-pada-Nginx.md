@@ -14,7 +14,7 @@
 
    * Install terlebih dahulu paket sqlite-devel karena untuk melakukan konfigurasi php membutuhkan sqlite3
      ```
-     sudo dnf install sqlite-devel
+     sudo dnf install sqlite-devel mysql
      ```
 
 ## Step 3: Download dan install php 8.1
