@@ -15,4 +15,4 @@
    * [Installasi PHP Extension BCMATH, BZ2, CALENDAR](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/wiki/Installasi-PHP-Extension-BCMATH,-BZ2,-CALENDAR)
    * [Installasi PHP Extension CURL, FILEINFO, GD](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/wiki/Installasi-PHP-Extension-CURL,-FILEINFO,-GD)
    * [Installasi PHP Extension INTL, MBSTRING, EXIF](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/wiki/Installasi-PHP-Extension-INTL,-MBSTRING,-EXIF)
-   * [Installasi PHP Extension MYSQLI, OPENSSL, PDO_MYSQL](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/wiki/Installasi-PHP-Extension-MYSQLI,-OPENSSL,-PDO_MYSQL)
+   * [Installasi PHP Extension MYSQLI, OPENSSL, PDO_MYSQL, XSL](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/wiki/Installasi-PHP-Extension-MYSQLI,-OPENSSL,-PDO_MYSQL,-XSL)
