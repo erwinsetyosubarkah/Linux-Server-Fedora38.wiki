@@ -1,12 +1,12 @@
-* Use the http version of git.gnome.org repo and set http_proxy environment variable
+
+* Contoh setting proxy di git
   ```
-  http_proxy=http://your.proxy.server:proxy_port
+  git config --global http.proxy http://10.15.3.20:80
+  git config --global https.proxy http://10.15.3.20:80
   ```
 
-* you might also need to add the proxy to git config
+* Cara unset
   ```
-  git config --global http.proxy $http_proxy
-  ```
-  ```
-  git clone http://git.gnome.org/browse/tracker
+  git config --global http.proxy --unset
+  git config --global https.proxy --unset
   ```
