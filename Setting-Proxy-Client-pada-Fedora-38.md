@@ -9,7 +9,7 @@
 
    * Set proxy settings ke dalam environment variables pada Sistem
      ```
-     MY_PROXY_URL="10.15.3.20:80"
+     MY_PROXY_URL=http://10.15.3.20:80
 
      HTTP_PROXY=$MY_PROXY_URL
      HTTPS_PROXY=$MY_PROXY_URL
@@ -33,7 +33,7 @@
      ```
    * Tambahkan baris berikut pada bagian akhir baris
      ```
-     proxy=10.15.3.20:80
+     proxy=http://10.15.3.20:80
      ```
 
 ## Setting proxy untuk CURL
@@ -44,7 +44,7 @@
      ```
    * Tambahkan baris berikut pada bagian akhir baris
      ```
-     proxy=10.15.3.20:80
+     proxy=http://10.15.3.20:80
      ```
 ## Setting proxy untuk WGET
 
@@ -54,7 +54,7 @@
      ```
    * Tambahkan baris berikut pada bagian akhir baris
      ```
-     http_proxy = 10.15.3.20:80
-     https_proxy = 10.15.3.20:80
-     ftp_proxy = 10.15.3.20:80
+     http_proxy = http://10.15.3.20:80
+     https_proxy = http://10.15.3.20:80
+     ftp_proxy = http://10.15.3.20:80
      ```
