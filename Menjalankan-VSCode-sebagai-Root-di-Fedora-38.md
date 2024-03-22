@@ -13,7 +13,7 @@
 
    * Selanjutnya ubah file vscode.sh menjadi executable
      ```
-     sudo chmode +x /usr/local/bin/vscode.sh
+     sudo cmode +x /usr/local/bin/vscode.sh
      ```
 
    * Kemudian buat symboliclink dari vscode.sh dengan nama vscode
