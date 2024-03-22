@@ -35,6 +35,10 @@
      ```
      proxy=http://10.15.3.20:80
      ```
+   * Kemudian jalankan perintah berikut
+     ```
+     source /etc/dnf/dnf.conf
+     ```
 
 ## Setting proxy untuk CURL
 
@@ -45,6 +49,10 @@
    * Tambahkan baris berikut pada bagian akhir baris
      ```
      proxy=http://10.15.3.20:80
+     ```
+   * Kemudian jalankan perintah berikut
+     ```
+     source ~/.curlrc
      ```
 ## Setting proxy untuk WGET
 
@@ -57,4 +65,8 @@
      http_proxy = http://10.15.3.20:80
      https_proxy = http://10.15.3.20:80
      ftp_proxy = http://10.15.3.20:80
+     ```
+   * Kemudian jalankan perintah berikut
+     ```
+     source /etc/wgetrc
      ```
