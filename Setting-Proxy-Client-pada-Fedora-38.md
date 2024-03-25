@@ -62,7 +62,3 @@
      https_proxy = http://10.15.3.20:80
      ftp_proxy = http://10.15.3.20:80
      ```
-   * Kemudian jalankan perintah berikut
-     ```
-     source /etc/wgetrc
-     ```
