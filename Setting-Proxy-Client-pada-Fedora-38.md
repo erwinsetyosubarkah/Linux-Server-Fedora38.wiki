@@ -35,10 +35,6 @@
      ```
      proxy=http://10.15.3.20:80
      ```
-   * Kemudian jalankan perintah berikut
-     ```
-     source /etc/dnf/dnf.conf
-     ```
 
 ## Setting proxy untuk CURL
 
