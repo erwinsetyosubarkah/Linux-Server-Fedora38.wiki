@@ -46,7 +46,7 @@
    * Lakukan konfigurasi dengan perintah ./configure --prefix=/usr/local/php81
      --prefix digunakan untuk mendefinisikan lokasi destinasi php81 akan diinstall
      ```
-     sudo ./configure --prefix=/usr/local/php81 --with-oci8=shared,instantclient,/usr/local/oracle/instantclient_12_2 --enable-pdo --with-pdo-oci=instantclient,/usr/local/oracle/instantclient_12_2,12.2 --enable-fpm
+     sudo ./configure --prefix=/usr/local/php81 --with-oci8=shared,instantclient,/usr/local/oracle/instantclient_12_2 --enable-pdo --with-pdo-oci=instantclient,/usr/local/oracle/instantclient_12_2,12.2.0.1.0 --enable-fpm
 
      ```
      ```
@@ -163,7 +163,7 @@
    * Lakukan konfigurasi dengan perintah ./configure --prefix=/usr/local/php73
      --prefix digunakan untuk mendefinisikan lokasi destinasi php73 akan diinstall
      ```
-     sudo ./configure --prefix=/usr/local/php73 --with-oci8=shared,instantclient,/usr/local/oracle/instantclient_12_2 --enable-pdo --with-pdo-oci=instantclient,/usr/local/oracle/instantclient_12_2,12.2 --enable-fpm
+     sudo ./configure --prefix=/usr/local/php73 --with-oci8=shared,instantclient,/usr/local/oracle/instantclient_12_2 --enable-pdo --with-pdo-oci=instantclient,/usr/local/oracle/instantclient_12_2,12.2.0.1.0 --enable-fpm
 
      ```
      ```
