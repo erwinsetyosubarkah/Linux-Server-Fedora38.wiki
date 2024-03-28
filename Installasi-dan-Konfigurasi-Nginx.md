@@ -49,14 +49,14 @@
   sudo mkdir -p /var/www/website2.com/html
   ```
 
-* Selanjutnya, ubah kepemilikan file sehingga nginx dapat menambah, menghapus, atau memodifikasi file di direktori.
+* Selanjutnya, tambah kepemilikan file sehingga nginx dapat menambah, menghapus, atau memodifikasi file di direktori.
   ```
-  sudo chown -R nginx:nginx /var/www/website1.com/html
+  sudo setfacl -R -m d:u:nginx:rwx /var/www/website1.com/html
   ```
 
 * Ulangi proses untuk direktori web kedua (pastikan untuk mengubah nama domain) dengan mengetik
   ```
-  sudo chown -R nginx:nginx /var/www/website2.com/html
+  sudo setfacl -R -m d:u:nginx:rwx /var/www/website2.com/html
   ```
 
 * Terakhir, berikan izin membaca untuk semua file di dalam direktori **_/var/www_** menggunakan perintah chmod:
