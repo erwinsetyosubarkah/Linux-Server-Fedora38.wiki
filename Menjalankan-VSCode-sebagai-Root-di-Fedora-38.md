@@ -1,5 +1,10 @@
 ## Proxy Setting
  	
+   * Buat file vscode_user_data pada direktori /home/.
+     ```
+     sudo mkdir /home/vscode_user_data
+     ```
+
    * Buat file vscode.sh pada direktori /usr/local/bin/.
      ```
      sudo vi /usr/local/bin/vscode.sh
@@ -7,7 +12,7 @@
 
    * Tuliskan baris berikut
      ```
-     sudo code . --no-sandbox --user-data-dir='.'
+     sudo code . --no-sandbox --user-data-dir='/home/vscode_user_data'
      ```
    * Kemudian simpan
 
