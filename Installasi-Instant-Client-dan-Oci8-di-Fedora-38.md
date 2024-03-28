@@ -97,7 +97,7 @@
      ```
    * Lakukan configure
      ```
-     sudo ./configure --with-oci8=instantclient,/usr/local/oracle/instantclient_12_2 --with-php-config=/usr/local/php81/bin/php-config
+     sudo ./configure --with-oci8=shared,instantclient,/usr/local/oracle/instantclient_12_2 --with-php-config=/usr/local/php81/bin/php-config
      ```
 
    * Lakukan make
