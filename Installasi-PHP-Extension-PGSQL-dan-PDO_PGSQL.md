@@ -47,7 +47,7 @@
      ```
 
  * Maka akan menghasilkan output seperti berikut
-     ![gambar 1](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/blob/main/Image/Installasi%20PHP%20Extension%20BCMATH%2C%20BZ2%2C%20CALENDAR/gambar1.png)
+     ![gambar 1](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/blob/main/Image/Installasi%20PHP%20Extension%20PGSQL%20dan%20PDO_PGSQL/gambar1.png)
 
    * Perhatikan bagian yang ditandai merah merupakan folder hasil installasi PGSQL (sesuaikan dengan output masing-masing)
 
@@ -114,7 +114,7 @@
      ```
 
  * Maka akan menghasilkan output seperti berikut
-     ![gambar 2](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/blob/main/Image/Installasi%20PHP%20Extension%20BCMATH%2C%20BZ2%2C%20CALENDAR/gambar2.png)
+     ![gambar 2](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/blob/main/Image/Installasi%20PHP%20Extension%20PGSQL%20dan%20PDO_PGSQL/gambar2.png)
 
    * Perhatikan bagian yang ditandai merah merupakan folder hasil installasi PDO_PGSQL (sesuaikan dengan output masing-masing)
 
