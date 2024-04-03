@@ -41,7 +41,7 @@
      ```
 
  * Maka akan menghasilkan output seperti berikut
-     ![gambar 1](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/blob/main/Image/Installasi%20PHP%20Extension%20MYSQLI%2C%20OPENSSL%2C%20PDO_MYSQL%2C%20XSL/gambar1.png)
+     ![gambar 1](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/blob/main/Image/Installasi%20PHP%20Extension%20MYSQLND%2C%20MYSQLI%2C%20OPENSSL%2C%20PDO_MYSQL%2C%20XSL/gambar1.png)
 
    * Perhatikan bagian yang ditandai merah merupakan folder hasil installasi MYSQLND (sesuaikan dengan output masing-masing)
 
@@ -108,7 +108,7 @@
      ```
 
  * Maka akan menghasilkan output seperti berikut
-     ![gambar 2](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/blob/main/Image/Installasi%20PHP%20Extension%20MYSQLI%2C%20OPENSSL%2C%20PDO_MYSQL%2C%20XSL/gambar2.png)
+     ![gambar 2](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/blob/main/Image/Installasi%20PHP%20Extension%20MYSQLND%2C%20MYSQLI%2C%20OPENSSL%2C%20PDO_MYSQL%2C%20XSL/gambar2.png)
 
    * Perhatikan bagian yang ditandai merah merupakan folder hasil installasi MYSQLI (sesuaikan dengan output masing-masing)
 
@@ -181,7 +181,7 @@
      ```
 
  * Maka akan menghasilkan output seperti berikut
-     ![gambar 3](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/blob/main/Image/Installasi%20PHP%20Extension%20MYSQLI%2C%20OPENSSL%2C%20PDO_MYSQL%2C%20XSL/gambar3.png)
+     ![gambar 3](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/blob/main/Image/Installasi%20PHP%20Extension%20MYSQLND%2C%20MYSQLI%2C%20OPENSSL%2C%20PDO_MYSQL%2C%20XSL/gambar3.png)
 
    * Perhatikan bagian yang ditandai merah merupakan folder hasil installasi OPENSSL (sesuaikan dengan output masing-masing)
 
@@ -248,7 +248,7 @@
      ```
 
  * Maka akan menghasilkan output seperti berikut
-     ![gambar 4](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/blob/main/Image/Installasi%20PHP%20Extension%20MYSQLI%2C%20OPENSSL%2C%20PDO_MYSQL%2C%20XSL/gambar4.png)
+     ![gambar 4](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/blob/main/Image/Installasi%20PHP%20Extension%20MYSQLND%2C%20MYSQLI%2C%20OPENSSL%2C%20PDO_MYSQL%2C%20XSL/gambar4.png)
 
    * Perhatikan bagian yang ditandai merah merupakan folder hasil installasi PDO_MYSQL (sesuaikan dengan output masing-masing)
 
@@ -321,7 +321,7 @@
      ```
 
  * Maka akan menghasilkan output seperti berikut
-     ![gambar 5](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/blob/main/Image/Installasi%20PHP%20Extension%20MYSQLI%2C%20OPENSSL%2C%20PDO_MYSQL%2C%20XSL/gambar5.png)
+     ![gambar 5](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/blob/main/Image/Installasi%20PHP%20Extension%20MYSQLND%2C%20MYSQLI%2C%20OPENSSL%2C%20PDO_MYSQL%2C%20XSL/gambar5.png)
 
    * Perhatikan bagian yang ditandai merah merupakan folder hasil installasi XSL (sesuaikan dengan output masing-masing)
 
