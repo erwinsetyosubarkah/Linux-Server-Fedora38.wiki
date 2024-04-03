@@ -1,0 +1,133 @@
+## Step 1: Installasi GD
+
+   * Masuk ke folder hasil extract PHP (contohnya php-8.1.24)
+
+     ```
+     cd php-8.1.24
+     ```
+
+   * Masuk ke folder ext/gd
+
+     ```
+     cd ext/gd
+     ```
+
+   * Lakukan phpize dengan perintah
+
+     ```
+     sudo /usr/local/php81/bin/phpize
+     ```
+
+   * Lakukan configure
+
+     ```
+     sudo ./configure --with-php-config=/usr/local/php81/bin/php-config
+     ```
+
+   * Lakukan make
+     ```
+     sudo make
+     ```
+
+   * Lakukan make install
+     ```
+     sudo make install
+     ```
+
+ * Maka akan menghasilkan output seperti berikut
+     ![gambar 1](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/blob/main/Image/Installasi%20PHP%20Extension%20PGSQL%20dan%20PDO_PGSQL/gambar1.png)
+
+   * Perhatikan bagian yang ditandai merah merupakan folder hasil installasi GD (sesuaikan dengan output masing-masing)
+
+   * Buka file php.ini (cara install php klik [disini](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/wiki/Installasi-Multiple-PHP-pada-Nginx)) dalam hal ini saya menggunakan php versi 8.1 dengan lokasi file php.ini berada pada /usr/local/php81/lib/php.ini
+     ```
+     sudo vi /usr/local/php81/lib/php.ini
+     ``` 
+
+   * Cari bagian extension_dir kemudian rubah isinya lokasi folder dimana lokasi output hasil make install gd pada gambar diatas yang ditandai merah sesuaikan dengan output masing-masing. Atau jika belum ada extension_dir maka tambahkan. Perhatikan juga jangan sampai diawali tanda ; di sebelum extension_dir
+     ```
+     extension_dir = "/usr/local/php81/lib/php/extensions/no-debug-non-zts-20210902/"
+     ```
+   
+   * Cari bagian extension=gd.so hilangkan tanda ; jika diawali tanda ; atau jika belum ada tambahkan manual baris berikut
+     ```
+     extension=gd.so
+     ```
+   * Kemudian simpan
+    
+   * Kemudian restart nginx
+     ```
+     sudo service nginx restart
+     ```
+
+   * Kemudian restart php dalam hal ini saya menggunakan php81 (sesuaikan dengan versi php masing-masing)
+     ```
+     sudo service php81-fpm restart
+     ```
+
+## Step 2: Installasi MCRYPT
+
+   * Masuk ke folder hasil extract PHP (contohnya php-8.1.24)
+
+     ```
+     cd php-8.1.24
+     ```
+
+   * Masuk ke folder ext/mcrypt
+
+     ```
+     cd ext/mcrypt
+     ```
+
+   * Lakukan phpize dengan perintah
+
+     ```
+     sudo /usr/local/php81/bin/phpize
+     ```
+
+   * Lakukan configure
+
+     ```
+     sudo ./configure --with-php-config=/usr/local/php81/bin/php-config
+     ```
+
+   * Lakukan make
+     ```
+     sudo make
+     ```
+
+   * Lakukan make install
+     ```
+     sudo make install
+     ```
+
+ * Maka akan menghasilkan output seperti berikut
+     ![gambar 2](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/blob/main/Image/Installasi%20PHP%20Extension%20PGSQL%20dan%20PDO_PGSQL/gambar2.png)
+
+   * Perhatikan bagian yang ditandai merah merupakan folder hasil installasi MCRYPT (sesuaikan dengan output masing-masing)
+
+   * Buka file php.ini (cara install php klik [disini](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/wiki/Installasi-Multiple-PHP-pada-Nginx)) dalam hal ini saya menggunakan php versi 8.1 dengan lokasi file php.ini berada pada /usr/local/php81/lib/php.ini
+     ```
+     sudo vi /usr/local/php81/lib/php.ini
+     ``` 
+
+   * Cari bagian extension_dir kemudian rubah isinya lokasi folder dimana lokasi output hasil make install mcrypt pada gambar diatas yang ditandai merah sesuaikan dengan output masing-masing. Atau jika belum ada extension_dir maka tambahkan. Perhatikan juga jangan sampai diawali tanda ; di sebelum extension_dir
+     ```
+     extension_dir = "/usr/local/php81/lib/php/extensions/no-debug-non-zts-20210902/"
+     ```
+   
+   * Cari bagian extension=mcrypt.so hilangkan tanda ; jika diawali tanda ; atau jika belum ada tambahkan manual baris berikut
+     ```
+     extension=mcrypt.so
+     ```
+   * Kemudian simpan
+    
+   * Kemudian restart nginx
+     ```
+     sudo service nginx restart
+     ```
+
+   * Kemudian restart php dalam hal ini saya menggunakan php81 (sesuaikan dengan versi php masing-masing)
+     ```
+     sudo service php81-fpm restart
+     ```
