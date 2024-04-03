@@ -17,3 +17,4 @@
    * [Installasi PHP Extension INTL, MBSTRING, EXIF](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/wiki/Installasi-PHP-Extension-INTL,-MBSTRING,-EXIF)
    * [Installasi PHP Extension MYSQLI, OPENSSL, PDO_MYSQL, XSL](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/wiki/Installasi-PHP-Extension-MYSQLI,-OPENSSL,-PDO_MYSQL,-XSL)
    * [Installasi PHP Extension PGSQL dan PDO_PGSQL](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/wiki/Installasi-PHP-Extension-PGSQL-dan-PDO_PGSQL)
+   * [Installasi PHP Extension GD dan MCRYPT](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/wiki/Installasi-PHP-Extension-GD-dan-MCRYPT)
