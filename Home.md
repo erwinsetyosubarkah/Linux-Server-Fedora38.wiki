@@ -19,3 +19,4 @@
    * [Installasi PHP Extension PGSQL dan PDO_PGSQL](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/wiki/Installasi-PHP-Extension-PGSQL-dan-PDO_PGSQL)
    * [Installasi PHP Extension MCRYPT](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/wiki/Installasi-PHP-Extension-MCRYPT)
    * [Install NodeJS](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/wiki/Install-NodeJS)
+   * [Membuat Script untuk Merubah Environment (merubah versi PHP, versi Instantclient dan versi node)](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/wiki/Membuat-Script-untuk-Merubah-Environment-(merubah-versi-PHP,-versi-Instantclient-dan-versi-node))
