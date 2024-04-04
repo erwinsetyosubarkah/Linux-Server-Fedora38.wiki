@@ -40,56 +40,34 @@
      sudo rm node-v18.20.1-linux-x64.tar.gz
      ```
 
-## Step 3: Instalasi JDK 7 dan JRE 7
-      * Extract file hasil download jdk7 dan jre7 yaitu file jdk-7u80-linux-x64.tar.gz dan jre-7u80-linux-x64.tar.gz arahkan ke folder /usr/local/
+## Step 4: Membuat Symboliclink dan testing
+     * buat symbolic link untuk node16 dan npm16
      ```
-     sudo tar -zxf jdk-7u80-linux-x64.tar.gz -C /usr/local/
-     sudo tar -zxf jre-7u80-linux-x64.tar.gz -C /usr/local/
+     sudo ln -s /usr/local/node/node16/bin/node /usr/bin/node16
      ```
-   * Maka hasil extract akan berada dalam folder /usr/local/jdk-7u80 dan /usr/local/jre-7u80
-   * Hapus file jdk-7u80-linux-x64.tar.gz dan jre-7u80-linux-x64.tar.gz yang sudah diextract
      ```
-     sudo rm jdk-7u80-linux-x64.tar.gz
-     sudo rm jre-7u80-linux-x64.tar.gz
-     ```
-## Step 4: Membuat system environment variable 
-
-   * Berikut kita akan membuat variable environment default java dalam hal ini saya akan menggunakan jdk 8 dan jre 8 sebagai defaultnya
-   * Buka file /etc/profile
-     ```
-     sudo vi /etc/profile
-     ```
-   * kemudian tambahkan baris berikut di paling bawah
-     ```
-     JAVA_HOME=/usr/local/jdk-8u202/
-     export JAVA_HOME
-     JRE_HOME=/usr/local/jre-8u202/
-     export JRE_HOME
+     sudo ln -s /usr/local/node/node16/bin/npm /usr/bin/npm16
      ```
 
-   * Buka file /etc/bash.bashrc
+     * buat symbolic link untuk node18 dan npm18
      ```
-     sudo vi /etc/bash.bashrc
+     sudo ln -s /usr/local/node/node18/bin/node /usr/bin/node18
      ```
-   * kemudian tambahkan baris berikut di paling bawah
      ```
-     JAVA_HOME=/usr/local/jdk-8u202/
-     export JAVA_HOME
-     JRE_HOME=/usr/local/jre-8u202/
-     export JRE_HOME
+     sudo ln -s /usr/local/node/node18/bin/npm /usr/bin/npm18
      ```
 
-   * kemudian symbolic link di folder /usr/bin
+   * lalu coba testing dengan menjalankan perintah berikut:
      ```
-     sudo ln -s /usr/local/jdk1.8.0_202/bin/java /usr/bin/java
+     node16 -v
      ```
-   * jika gagal karena sudah ada symbolic link dengan nama java di folder /usr/bin maka hapus terlebih dulu
      ```
-     sudo rm /usr/bin/java
+     npm16 -v
      ```
-   * coba buat lagi symbolic link lagi
-   * jika sudah berhasil silahkan restart pc
-   * lalu coba jalankan perintah berikut:
+
      ```
-     java -version
+     node18 -v
+     ```
+     ```
+     npm18 -v
      ```
