@@ -1,5 +1,3 @@
-# Membuat Script untuk Merubah Environment (merubah versi PHP, versi Instantclient dan versi node)
-
    * Pertama buatlah sebuah file executable dalam hal ini saya akan membuat di folder /home dengan nama file contohnya change-env.sh
      ```
      sudo vi /home/change-env.sh
