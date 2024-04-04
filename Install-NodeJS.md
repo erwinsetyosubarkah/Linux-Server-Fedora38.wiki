@@ -40,35 +40,13 @@
      sudo rm node-v18.20.1-linux-x64.tar.gz
      ```
 
-## Step 4: Membuat Symboliclink dan testing
-   * buat symbolic link untuk node16 dan npm16
+## Step 4: Testing
+
+   * coba testing dengan menjalankan perintah berikut:
      ```
-     sudo ln -s /usr/local/node/node16/bin/node /usr/bin/node16
+     /usr/local/node/node16/bin/node -v
      ```
 
      ```
-     sudo ln -s /usr/local/node/node16/lib/node_modules/npm/bin/npm /usr/bin/npm16
-     ```
-
-   * buat symbolic link untuk node18 dan npm18
-     ```
-     sudo ln -s /usr/local/node/node18/bin/node /usr/bin/node18
-     ```
-     ```
-     sudo ln -s /usr/local/node/node18/lib/node_modules/npm/bin/npm /usr/bin/npm18
-     ```
-
-   * lalu coba testing dengan menjalankan perintah berikut:
-     ```
-     node16 -v
-     ```
-     ```
-     npm16 -v
-     ```
-
-     ```
-     node18 -v
-     ```
-     ```
-     npm18 -v
+     /usr/local/node/node18/bin/node -v
      ```
