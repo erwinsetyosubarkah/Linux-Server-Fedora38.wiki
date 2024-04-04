@@ -13,6 +13,11 @@
      sudo tar -zxf node-v16.20.2-linux-x64.tar.gz -C /usr/local/node/
      ```
    * Maka hasil extract akan berada dalam folder /usr/local/node/
+   * Rename folder hasil extract node-v16.20.2-linux-x64.tar.gz menjadi node16
+     ```
+     sudo mv /usr/local/node/node-v16.20.2-linux-x64 /usr/local/node/node16
+     ```
+
    * Hapus file node-v16.20.2-linux-x64.tar.gz yang sudah diextract
      ```
      sudo rm node-v16.20.2-linux-x64.tar.gz
@@ -25,6 +30,11 @@
      sudo tar -zxf node-v18.20.1-linux-x64.tar.gz -C /usr/local/node/
      ```
    * Maka hasil extract akan berada dalam folder /usr/local/node/
+   * Rename folder hasil extract node-v18.20.1-linux-x64.tar.gz menjadi node16
+     ```
+     sudo mv /usr/local/node/node-v18.20.1-linux-x64 /usr/local/node/node18
+     ```
+
    * Hapus file node-v18.20.1-linux-x64.tar.gz yang sudah diextract
      ```
      sudo rm node-v18.20.1-linux-x64.tar.gz
