@@ -41,15 +41,16 @@
      ```
 
 ## Step 4: Membuat Symboliclink dan testing
-     * buat symbolic link untuk node16 dan npm16
+   * buat symbolic link untuk node16 dan npm16
      ```
      sudo ln -s /usr/local/node/node16/bin/node /usr/bin/node16
      ```
+
      ```
      sudo ln -s /usr/local/node/node16/bin/npm /usr/bin/npm16
      ```
 
-     * buat symbolic link untuk node18 dan npm18
+   * buat symbolic link untuk node18 dan npm18
      ```
      sudo ln -s /usr/local/node/node18/bin/node /usr/bin/node18
      ```
