@@ -18,3 +18,4 @@
    * [Installasi PHP Extension MYSQLND, MYSQLI, OPENSSL, PDO_MYSQL, XSL](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/wiki/Installasi-PHP-Extension-MSQLND,-MYSQLI,-OPENSSL,-PDO_MYSQL,-XSL)
    * [Installasi PHP Extension PGSQL dan PDO_PGSQL](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/wiki/Installasi-PHP-Extension-PGSQL-dan-PDO_PGSQL)
    * [Installasi PHP Extension MCRYPT](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/wiki/Installasi-PHP-Extension-MCRYPT)
+   * [Install NodeJS](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/wiki/Install-NodeJS)
