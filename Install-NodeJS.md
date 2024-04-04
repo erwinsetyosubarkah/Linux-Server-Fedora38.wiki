@@ -1,48 +1,34 @@
 ## Step 1: Download NodeJS 16 dan NodeJS 18
-   * Download NodeJs dari website [nodejs.org](https://www.nodejs.org/). Dalam hal ini kita akan menginstall nodeJS 16 dan nodejs 18 maka download paket source code [node-v16.20.2.tar.gz](https://nodejs.org/dist/v16.20.2/node-v16.20.2.tar.gz) dan [node-v18.20.1.tar.gz](https://nodejs.org/dist/v18.20.1/node-v18.20.1.tar.gz)
-
-## Step 2: Instalasi nodeJS 16
+   * Download NodeJs dari website [nodejs.org](https://nodejs.org/dist/). Dalam hal ini kita akan menginstall nodeJS 16 dan nodejs 18 maka download paket source code [node-v16.20.2-linux-x64.tar.gz](https://nodejs.org/dist/latest-v16.x/node-v16.20.2-linux-x64.tar.gz) dan [node-v18.20.1-linux-x64.tar.gz](https://nodejs.org/dist/latest-v18.x/node-v18.20.1-linux-x64.tar.gz)
 
    * Buat folder baru /usr/local/node/
      ```
      sudo mkdir /usr/local/node/
      ```
 
-   * Extract file hasil download nodejs 16 yaitu file node-v16.20.2.tar.gz arahkan ke folder /usr/local/node/
+## Step 2: Instalasi nodeJS 16
+
+   * Extract file hasil download nodejs 16 yaitu file node-v16.20.2-linux-x64.tar.gz arahkan ke folder /usr/local/node/
      ```
-     sudo tar -zxf node-v16.20.2.tar.gz -C /usr/local/node/
+     sudo tar -zxf node-v16.20.2-linux-x64.tar.gz -C /usr/local/node/
      ```
    * Maka hasil extract akan berada dalam folder /usr/local/node/
-   * Hapus file node-v16.20.2.tar.gz yang sudah diextract
+   * Hapus file node-v16.20.2-linux-x64.tar.gz yang sudah diextract
      ```
-     sudo rm node-v16.20.2.tar.gz
-     ```
-
-   * Install dependency yang dibutuhkan
-     ```
-     sudo dnf install python3 gcc-c++
+     sudo rm node-v16.20.2-linux-x64.tar.gz
      ```
 
-   * masuk ke folder hasil extrak
-     ```
-     cd node-v16.20.2
-     ```
+## Step 3: Instalasi nodeJS 18
 
-   * lakukan configure
+   * Extract file hasil download nodejs 18 yaitu file node-v18.20.1-linux-x64.tar.gz arahkan ke folder /usr/local/node/
      ```
-     sudo ./configure
-     ```   
-
-   * lakukan make -j4
+     sudo tar -zxf node-v18.20.1-linux-x64.tar.gz -C /usr/local/node/
      ```
-     sudo make -j4
-     ```  
-
-   * lakukan make install dan arahkan ke folder /usr/local/node/node16
+   * Maka hasil extract akan berada dalam folder /usr/local/node/
+   * Hapus file node-v18.20.1-linux-x64.tar.gz yang sudah diextract
      ```
-     sudo make install PREFIX=/usr/local/node/node16
-     ```  
-
+     sudo rm node-v18.20.1-linux-x64.tar.gz
+     ```
 
 ## Step 3: Instalasi JDK 7 dan JRE 7
       * Extract file hasil download jdk7 dan jre7 yaitu file jdk-7u80-linux-x64.tar.gz dan jre-7u80-linux-x64.tar.gz arahkan ke folder /usr/local/
