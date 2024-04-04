@@ -47,7 +47,7 @@
      ```
 
      ```
-     sudo ln -s /usr/local/node/node16/bin/npm /usr/bin/npm16
+     sudo ln -s /usr/local/node/node16/lib/node_modules/npm/bin/ /usr/bin/npm16
      ```
 
    * buat symbolic link untuk node18 dan npm18
@@ -55,7 +55,7 @@
      sudo ln -s /usr/local/node/node18/bin/node /usr/bin/node18
      ```
      ```
-     sudo ln -s /usr/local/node/node18/bin/npm /usr/bin/npm18
+     sudo ln -s /usr/local/node/node18/lib/node_modules/npm/bin/ /usr/bin/npm18
      ```
 
    * lalu coba testing dengan menjalankan perintah berikut:
