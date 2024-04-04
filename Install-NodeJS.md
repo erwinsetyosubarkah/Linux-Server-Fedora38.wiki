@@ -23,6 +23,27 @@
      sudo dnf install python3 gcc-c++
      ```
 
+   * masuk ke folder hasil extrak
+     ```
+     cd node-v16.20.2
+     ```
+
+   * lakukan configure
+     ```
+     sudo ./configure
+     ```   
+
+   * lakukan make -j4
+     ```
+     sudo make -j4
+     ```  
+
+   * lakukan make install dan arahkan ke folder /usr/local/node/node16
+     ```
+     sudo make install PREFIX=/usr/local/node/node16
+     ```  
+
+
 ## Step 3: Instalasi JDK 7 dan JRE 7
       * Extract file hasil download jdk7 dan jre7 yaitu file jdk-7u80-linux-x64.tar.gz dan jre-7u80-linux-x64.tar.gz arahkan ke folder /usr/local/
      ```
