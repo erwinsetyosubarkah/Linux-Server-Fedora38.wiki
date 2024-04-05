@@ -120,6 +120,16 @@
 
      echo -e '\r'
      echo -e '\r'
+     if [ "$phpuserinput" == "1" ]; then
+       sudo service nginx restart
+       sudo service php56-fpm restart
+
+     elif [ "$phpuserinput" == "2" ]; then
+       sudo service nginx restart
+       sudo service php81-fpm restart
+
+     fi
+
      echo "Environment yang dipilih"
      echo "PHP = $phpv"
      echo "Instantclient = $instantv"
