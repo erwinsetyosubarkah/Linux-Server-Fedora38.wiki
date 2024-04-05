@@ -88,7 +88,7 @@
    * Lakukan configure
 
      ```
-     sudo ./configure --with-php-config=/usr/local/php81/bin/php-config
+     sudo ./configure --with-php-config=/usr/local/php81/bin/php-config 
      ```
 
    * Lakukan make
@@ -133,6 +133,11 @@
      ```
 
 ## Step 3: Installasi GD
+   * Install library freetype-devel
+
+     ```
+     sudo dnf install freetype-devel
+     ```
 
    * Masuk ke folder hasil extract PHP (contohnya php-8.1.24)
 
@@ -155,7 +160,7 @@
    * Lakukan configure
 
      ```
-     sudo ./configure --with-php-config=/usr/local/php81/bin/php-config
+     sudo ./configure --with-php-config=/usr/local/php81/bin/php-config --with-freetype
      ```
 
    * Lakukan make
