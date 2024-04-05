@@ -61,6 +61,11 @@
     sudo cp php.ini-production /usr/local/php81/lib/php.ini
     ```
 
+  * Konfigurasi timezone dengan mencari setting _**date.timezone**_ dan isi menjadi _**Asia/Jakarta**_ 
+    ```
+    sudo vi /usr/local/php81/lib/php.ini
+    ```
+
   * Load konfigurasi php.ini
     ```
     sudo /usr/local/php81/bin/php --ini
@@ -176,6 +181,10 @@
   * Copy php.ini-production dari folder hasil extract ke folder lib pada folder destinasi install 
     ```
     sudo cp php.ini-production /usr/local/php73/lib/php.ini
+    ```
+  * Konfigurasi timezone dengan mencari setting _**date.timezone**_ dan isi menjadi _**Asia/Jakarta**_ 
+    ```
+    sudo vi /usr/local/php73/lib/php.ini
     ```
 
   * Load konfigurasi php.ini
