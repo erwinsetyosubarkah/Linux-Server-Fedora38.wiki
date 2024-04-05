@@ -27,7 +27,7 @@
    * Lakukan configure
 
      ```
-     sudo ./configure --with-php-config=/usr/local/php81/bin/php-config --with-mysql=/usr/bin/mysql_config
+     sudo ./configure --with-php-config=/usr/local/php81/bin/php-config
      ```
 
    * Lakukan make
