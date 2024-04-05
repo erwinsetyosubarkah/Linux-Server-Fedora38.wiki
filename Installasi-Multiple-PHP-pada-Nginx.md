@@ -46,8 +46,7 @@
    * Lakukan konfigurasi dengan perintah ./configure --prefix=/usr/local/php81
      --prefix digunakan untuk mendefinisikan lokasi destinasi php81 akan diinstall
      ```
-     sudo ./configure --prefix=/usr/local/php81 --enable-fpm
-
+     sudo ./configure --prefix=/usr/local/php81 --enable-fpm --disable-short-tags --with-openssl --with-pcre-regex --with-pcre-jit --with-zlib --enable-bcmath --with-bz2 --enable-calendar --with-curl --enable-exif --with-gd --enable-intl --enable-mbstring --with-mysqli --enable-pcntl --with-pdo-mysql --enable-soap --enable-sockets --with-xmlrpc --enable-zip --with-webp-dir --with-jpeg-dir --with-png-dir --with-oci8=shared,instantclient,/usr/local/oracle/instantclient_12_2 --with-pdo-oci=instantclient,/usr/local/oracle/instantclient_12_2,12.2.0.1.0
      ```
      ```
      sudo make
@@ -168,8 +167,7 @@
    * Lakukan konfigurasi dengan perintah ./configure --prefix=/usr/local/php73
      --prefix digunakan untuk mendefinisikan lokasi destinasi php73 akan diinstall
      ```
-     sudo ./configure --prefix=/usr/local/php73 --enable-fpm
-
+     sudo ./configure --prefix=/usr/local/php73 --enable-fpm --disable-short-tags --with-openssl --with-pcre-regex --with-pcre-jit --with-zlib --enable-bcmath --with-bz2 --enable-calendar --with-curl --enable-exif --with-gd --enable-intl --enable-mbstring --with-mysqli --enable-pcntl --with-pdo-mysql --enable-soap --enable-sockets --with-xmlrpc --enable-zip --with-webp-dir --with-jpeg-dir --with-png-dir --with-oci8=shared,instantclient,/usr/local/oracle/instantclient_12_2 --with-pdo-oci=instantclient,/usr/local/oracle/instantclient_12_2,12.2.0.1.0
      ```
      ```
      sudo make
