@@ -155,7 +155,7 @@
    * Lakukan configure
 
      ```
-     sudo ./configure --with-php-config=/usr/local/php81/bin/php-config --with-jpeg
+     sudo ./configure --with-php-config=/usr/local/php81/bin/php-config
      ```
 
    * Lakukan make
