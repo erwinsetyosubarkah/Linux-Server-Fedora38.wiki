@@ -152,10 +152,22 @@
      sudo /usr/local/php81/bin/phpize
      ```
 
+   * Buat folder jpeg6, libpng dan feetypemake di dalam folder installasi php81
+
+     ```
+     sudo mkdir /usr/local/php81/jpeg6
+     ```
+     ```
+     sudo mkdir /usr/local/php81/libpng
+     ```
+     ```
+     sudo mkdir /usr/local/php81/feetypemake
+     ```
+
    * Lakukan configure
 
      ```
-     sudo ./configure --with-php-config=/usr/local/php81/bin/php-config
+     sudo ./configure --with-php-config=/usr/local/php81/bin/php-config --with-jpeg=/usr/local/php81/jpeg6 --with-png=/usr/local/php81/libpng --with-freetype=/usr/local/php81/freetypemake
      ```
 
    * Lakukan make
