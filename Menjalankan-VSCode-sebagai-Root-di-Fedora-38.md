@@ -1,4 +1,4 @@
-## Proxy Setting
+## Menjalankan VSCode sebagai Root di Fedora 38
  	
    * Buat file vscode_user_data pada direktori /home/.
      ```
