@@ -1,5 +1,5 @@
 ## Step 1: Download NodeJS 16 dan NodeJS 18
-   * Download NodeJs dari website [nodejs.org](https://nodejs.org/dist/). Dalam hal ini kita akan menginstall nodeJS 16 dan nodejs 18 maka download paket source code [node-v16.20.2-linux-x64.tar.gz](https://nodejs.org/dist/latest-v16.x/node-v16.20.2-linux-x64.tar.gz) dan [node-v18.20.1-linux-x64.tar.gz](https://nodejs.org/dist/latest-v18.x/node-v18.20.1-linux-x64.tar.gz)
+   * Download NodeJs dari website [nodejs.org](https://nodejs.org/dist/). Dalam hal ini kita akan menginstall nodeJS 16 dan nodejs 18 maka download paket source code [node-v16.20.2-linux-x64.tar.gz](https://nodejs.org/dist/latest-v16.x/node-v16.20.2-linux-x64.tar.gz) dan [node-v18.20.2-linux-x64.tar.gz](https://nodejs.org/dist/latest-v18.x/node-v18.20.2-linux-x64.tar.gz)
 
    * Buat folder baru /usr/local/node/
      ```
@@ -25,19 +25,19 @@
 
 ## Step 3: Instalasi nodeJS 18
 
-   * Extract file hasil download nodejs 18 yaitu file node-v18.20.1-linux-x64.tar.gz arahkan ke folder /usr/local/node/
+   * Extract file hasil download nodejs 18 yaitu file node-v18.20.2-linux-x64.tar.gz arahkan ke folder /usr/local/node/
      ```
-     sudo tar -zxf node-v18.20.1-linux-x64.tar.gz -C /usr/local/node/
+     sudo tar -zxf node-v18.20.2-linux-x64.tar.gz -C /usr/local/node/
      ```
    * Maka hasil extract akan berada dalam folder /usr/local/node/
-   * Rename folder hasil extract node-v18.20.1-linux-x64.tar.gz menjadi node16
+   * Rename folder hasil extract node-v18.20.2-linux-x64.tar.gz menjadi node16
      ```
-     sudo mv /usr/local/node/node-v18.20.1-linux-x64 /usr/local/node/node18
+     sudo mv /usr/local/node/node-v18.20.2-linux-x64 /usr/local/node/node18
      ```
 
-   * Hapus file node-v18.20.1-linux-x64.tar.gz yang sudah diextract
+   * Hapus file node-v18.20.2-linux-x64.tar.gz yang sudah diextract
      ```
-     sudo rm node-v18.20.1-linux-x64.tar.gz
+     sudo rm node-v18.20.2-linux-x64.tar.gz
      ```
 
 ## Step 4: Testing
