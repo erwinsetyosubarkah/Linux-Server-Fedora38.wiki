@@ -56,8 +56,18 @@
      ```
      sudo chmod +x /home/custom-res.sh
      ```
-   * Jalankan file custom-res.sh setiap kali akan menggunakan resolusi tersebut dengan cara
+   * buka file ~/.bash_profile
+     ```
+     sudo vi ~/.bash_profile
+     ```
+
+   * tambahkan baris berikut pada file ~/.bash_profile
      ```
      /home/custom-res.sh
+     ```
+
+   * Jalankan perintah berikut
+     ```
+     source ~/.bash_profile
      ```
      
