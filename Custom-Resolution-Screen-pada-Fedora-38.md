@@ -1,4 +1,34 @@
 # Custom Resolution Screen pada Fedora 38
+## 1. Cara Pertama
+   * Lihat perangkat 'grafis' mana yang digunakan untuk tampilan Anda saat ini:
+     ```
+     ls /sys/class/drm/card*
+     ```
+
+   * Dari output tersebut, Anda dapat melihat resolusi yang diketahui untuk setiap tampilan dengan melihat file modes, jika ada (jika tidak ada, kemungkinan besar Anda memilih perangkat yang salah):
+     ```
+     cat /sys/class/drm/card1-VGA-1/modes
+     ```
+
+   * Setelah mengonfirmasi nama monitor untuk digunakan saat menambahkan baris GRUB_CMDLINE_LINUX di konfigurasi grub, menambahkan resolusi monitor palsu untuk perangkat tersebut saya edit /etc/default/grub. Misalnya, saya menambahkan video=VGA-1:1280x1024@60" ke baris tersebut, yang menambahkan opsi resolusi 1280x1024 @60Hz di konfigurasi saya:
+     ```
+     sudo vi /etc/default/grub
+     ```
+
+   * Ubah isi dari baris **GRUB_CMDLINE_LINUX_DEFAULT** menjadi seperti berikut:
+     ```
+     GRUB_CMDLINE_LINUX_DEFAULT="quiet video=VGA-1:1280x1024@60"
+     ```
+
+   * Setelah merubah isi dari file **/etc/default/grub** jalankan perintah berikut untuk mengupdate setting pada grub:
+     ```
+     sudo grub2-mkconfig -o /boot/grub2/grub.cfg
+     ```
+
+   * Terakhir restart PC maka display baru akan terupdate
+
+
+## 2. Cara Kedua
    * cara ini hanya bisa digunakan untuk desktop x11 pada gnome atau plasma jadi pastikan ketika login rubah ke x11 plasma atau x11 gnome
 
    * Install xrandr
