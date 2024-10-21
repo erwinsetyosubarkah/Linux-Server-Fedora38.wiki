@@ -1,5 +1,5 @@
 # Custom Resolution Screen pada Fedora 38
-## 1. Cara Pertama
+## 1. Cara Pertama (Untuk wayland gnome atau plashma)
    * Lihat perangkat 'grafis' mana yang digunakan untuk tampilan Anda saat ini:
      ```
      ls /sys/class/drm/card*
@@ -28,7 +28,8 @@
    * Terakhir restart PC maka display baru akan terupdate
 
 
-## 2. Cara Kedua
+## 2. Cara Kedua (untuk x11 plasma atau x11 gnome
+)
    * cara ini hanya bisa digunakan untuk desktop x11 pada gnome atau plasma jadi pastikan ketika login rubah ke x11 plasma atau x11 gnome
 
    * Install xrandr
